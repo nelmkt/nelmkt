@@ -60,7 +60,7 @@ The numbers I'm proudest of: 94.1% accuracy across 6 fault types with only 0.3% 
 
 ### [Wahaj - وهّاج](https://github.com/nelmkt/Wahaj-Framework)
 
-<a href="https://github.com/nelmkt/Wahaj-Framework"><img align="right" width="360" src="https://raw.githubusercontent.com/nelmkt/Wahaj-Framework/v11-framework-ml/figures_r1/fig_r1_dose_contrasts.png" alt="Wahaj: measured land surface temperature change for each number of greened pixels, relative to matched never-vegetated controls"></a>
+<a href="https://nelmkt.github.io/Wahaj-Framework/demo/"><img align="right" width="360" src="https://raw.githubusercontent.com/nelmkt/Wahaj-Framework/v11-framework-ml/docs/assets/wahaj_demo.png" alt="The Wahaj interactive demo: measured cooling, model error and the cost of each degree of cooling in Jeddah"></a>
 
 Jeddah plants trees to cool down, but almost every one of them is watered with desalinated seawater, and desalination eats energy. I wanted to know if that trade is actually worth it, so I built a framework in Python and Google Earth Engine to measure it from Landsat images.
 
