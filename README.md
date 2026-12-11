@@ -25,13 +25,13 @@
 
 ## About me
 
-It started with a trash bin. In my last year of high school I built [Aykah](https://github.com/nelmkt/Smart-Bin-Aykah), a solar-powered smart bin, for my graduation project. It turned into a patent, and at 16 it got me the UN's Young Researchers Award in Modern Technologies at COP16 in Riyadh, which made me the youngest Saudi UN researcher in that field. I was the youngest of 209 researchers and professors from 36 countries.
+It started with a trash bin. In my last year of high school I built [Aykah](https://github.com/nelmkt/Smart-Bin-Aykah), a solar-powered smart bin, for my graduation project. It turned into a patent, and at 16 it got me the UN's Young Researchers Award in Modern Technologies at COP16 in Riyadh, which made me the youngest Saudi UN researcher in that field. 
 
 What Aykah really taught me is that I love the whole loop: notice a problem, build something for it, then test it until I actually believe it works. Building is the fun part. Testing is where I learn things.
 
-These days I study computer science at KAU, and most of my time goes into machine learning on messy, real data. [Wahaj](https://github.com/nelmkt/Wahaj-Framework) uses satellite images to measure how much trees really cool Jeddah, and it refuses to trust a model just because the model looks accurate. [Maeen](https://github.com/nelmkt/maeen) listens to sensors inside water pipes and tells you what's leaking, where, and why.
+These days I study computer science at KAU, and most of my time goes into machine learning on messy data. [Wahaj](https://github.com/nelmkt/Wahaj-Framework) uses satellite images to measure how much trees really cool Jeddah, and it refuses to trust a model just because the model looks accurate. [Maeen](https://github.com/nelmkt/maeen) listens to sensors inside water pipes and tells you what's leaking, where, and why.
 
-I want to do a Ph.D. and stay in research for as long as they'll let me. Outside of code I draw and paint a lot, which is why [my website](https://nelmkt.com) is a little arcade you can play (there's a normal version too, I promise, one click away).
+I want to do a Ph.D. and stay in research for as long as they'll let me. Outside of code I draw and paint a lot, which is why [my website](https://nelmkt.com) is a little arcade you can play (there's a normal version too).
 
 <p align="center"><img src="assets/divider.svg" width="600" alt=""></p>
 
