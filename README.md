@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <b>Hi, I'm Nelly. I like building things, and then trying hard to prove them wrong.</b><br>
+  <b>Hi, I'm Nelly. I build with machine learning and real-world data, wherever there's a problem worth solving.</b><br>
   Computer science at King Abdulaziz University (FCIT, Waed track), Jeddah<br>
   Youngest Saudi UN researcher in modern technologies · 9 national and international awards
 </p>
@@ -31,7 +31,9 @@ What Aykah really taught me is that I love the whole loop: notice a problem, bui
 
 These days I study computer science at KAU, and most of my time goes into machine learning on messy data. [Wahaj](https://github.com/nelmkt/Wahaj-Framework) uses satellite images to measure how much trees really cool Jeddah, and it refuses to trust a model just because the model looks accurate. [Maeen](https://github.com/nelmkt/maeen) listens to sensors inside water pipes and tells you what's leaking, where, and why.
 
-I want to do a Ph.D. and stay in research for as long as they'll let me. Outside of code I draw and paint a lot, which is why [my website](https://nelmkt.com) is a little arcade you can play (there's a normal version too).
+My projects so far lean towards sustainability, but that's where the problems happened to find me, not the only thing I want to work on. I'd love to take on engineering and health problems next, anywhere careful ML and real data can make a difference.
+
+I want to do a Ph.D. and stay in research for as long as they'll let me. Outside of research I'm a gamer, and I draw and paint a lot, so [my website](https://nelmkt.com) ended up as a little arcade you can actually play (there's a normal version too).
 
 <p align="center"><img src="assets/divider.svg" width="600" alt=""></p>
 
@@ -240,7 +242,7 @@ I like being in the room where things get planned. Right now that mostly means t
 
 ## Get in touch
 
-Working on something in ML, remote sensing or sustainability and want another pair of hands? I'd really like to hear about it. [Email](mailto:nelly@nelmkt.com) or [LinkedIn](https://www.linkedin.com/in/nelmkt/) reaches me fastest, and I'm on [X](https://x.com/nelmkt) too. Arabic or English, both are fine.
+Working on something in ML, engineering, health, remote sensing or sustainability and want another pair of hands? I'd really like to hear about it. [Email](mailto:nelly@nelmkt.com) or [LinkedIn](https://www.linkedin.com/in/nelmkt/) reaches me fastest, and I'm on [X](https://x.com/nelmkt) too. Arabic or English, both are fine.
 
 Or skip all that and go press start at [nelmkt.com](https://nelmkt.com).
 
