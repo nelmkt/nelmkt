@@ -3,9 +3,9 @@
 </p>
 
 <p align="center">
-  <b>Undergraduate researcher merging technology with complex problems to contribute in real-world impact.</b><br>
-  Computer Science at King Abdulaziz University, FCIT - Waed Distinctive Excellence track, Jeddah, Saudi Arabia<br>
-  Youngest UN-certified Saudi researcher - 8 national and international recognitions and 9 national and international awards
+  <b>Hi, I'm Nelly. I build things that measure the real world and then check whether they're right.</b><br>
+  CS student at King Abdulaziz University (FCIT, Waed track) in Jeddah, Saudi Arabia<br>
+  Youngest UN-certified Saudi researcher - 9 national and international awards
 </p>
 
 <p align="center">
@@ -25,13 +25,11 @@
 
 ## About me
 
-I'm a computer science student at King Abdulaziz University who loves solving problems with code and hardware, from machine learning models and full-stack web apps to [Aykah](https://github.com/nelmkt/Smart-Bin-Aykah), a solar-powered smart waste bin I designed, built and prototyped end to end.
+My first real project was a trash bin. [Aykah](https://github.com/nelmkt/Smart-Bin-Aykah) started as my high school graduation project and turned into a solar-powered smart bin, a patent, and a UN award at COP16 when I was 16. That's when I realised I like the whole loop: finding a problem, building something for it, and then testing it hard enough to know if it actually works.
 
-My research connects computing with real-world systems: reproducible ML pipelines, satellite data and IoT, from measuring what urban greening really does in [Wahaj](https://github.com/nelmkt/Wahaj-Framework) to catching pipeline leaks in real time with [Maeen](https://github.com/nelmkt/maeen). I'm aiming for a Ph.D. and a career in academia. Away from the keyboard, I'm an artist.
+Now I study computer science at KAU and most of my time goes into machine learning on real data. [Wahaj](https://github.com/nelmkt/Wahaj-Framework) uses satellite images to measure how much urban trees actually cool a city, and refuses to trust a model that only looks accurate. [Maeen](https://github.com/nelmkt/maeen) listens to sensors inside water pipes and says what's leaking, where, and why.
 
-- **Leading** the Technical Committee of the Waed Students Community at KAU
-- **Focus areas:** AI/ML engineering, full-stack web development, IoT and embedded systems, remote sensing, sustainable technology
-- **Portfolio** at [nelmkt.com](https://nelmkt.com): a playable retro arcade, with a professional mode one click away
+I want to do a Ph.D. and stay in research. When I'm not coding I'm usually drawing or painting, which is also why [my website](https://nelmkt.com) is a playable arcade (there's a normal version too, one click away).
 
 <p align="center"><img src="assets/divider.svg" width="600" alt=""></p>
 
@@ -41,12 +39,9 @@ My research connects computing with real-world systems: reproducible ML pipeline
 
 <a href="https://github.com/nelmkt/maeen"><img align="right" width="360" src="https://raw.githubusercontent.com/nelmkt/maeen/main/reports/leak_size_sweep.png" alt="Maeen: leak detection and correct pipe segment for every leak size, from under 2% of the flow upward"></a>
 
-Real-time detection, location and explanation of leaks and water-quality problems in water pipelines. It turns in-pipe sensor streams into decisions: what is wrong, where, how serious, why and what to do. *Maeen* is the Quranic word for flowing, pure water.
+My newest project. Maeen watches pressure, flow and water-quality sensors along a pipeline and turns them into a plain answer: what's wrong, where it is, how bad it is, and what to do. The name is the Quranic word for flowing, pure water.
 
-- **Accuracy:** physics-aware features plus gradient boosting reach 94.1% fault-type accuracy across 6 classes with 0.3% false alarms on unseen scenarios, against 78.5% for classic threshold rules
-- **Location:** the right pair of devices 99.9% of the time, within about 110 m on a 5 km line, with a 5-minute median detection delay for leaks
-- **Prototype:** complete and working, trained and stress-tested on a physics-based pipeline simulator with randomised leaks, blockages, contamination, corrosion and sensor faults
-- **Engineering:** a FastAPI service with an Arabic/English dashboard, plain-language evidence for every alert, a model registry and a CI quality gate
+The part I'm proudest of is that it beats the usual threshold rules by a lot: 94.1% accuracy across 6 fault types with 0.3% false alarms on scenarios it never saw (threshold rules get 78.5%). It finds the right pipe segment 99.9% of the time, to within about 110 m on a 5 km line, and catches a typical leak in about 5 minutes. It's a working prototype, trained and stress-tested on a physics-based simulator, with a FastAPI service and an Arabic/English dashboard that explains every alert.
 
 <p>
   <a href="https://github.com/nelmkt/maeen/blob/main/reports/EVALUATION.md"><img src="https://img.shields.io/badge/Evaluation%20report-3d9be9?style=flat-square&labelColor=2a0a20" alt="Evaluation report"></a>
@@ -59,17 +54,15 @@ Real-time detection, location and explanation of leaks and water-quality problem
 
 <br clear="right">
 
-### [Wahaj - وهاج](https://github.com/nelmkt/Wahaj-Framework)
+### [Wahaj - وهّاج](https://github.com/nelmkt/Wahaj-Framework)
 
 <a href="https://github.com/nelmkt/Wahaj-Framework"><img align="right" width="360" src="https://raw.githubusercontent.com/nelmkt/Wahaj-Framework/v11-framework-ml/figures_r1/fig_r1_dose_contrasts.png" alt="Wahaj: measured land surface temperature change for each number of greened pixels, relative to matched never-vegetated controls"></a>
 
-A reproducible machine learning framework, in Python and Google Earth Engine, for weighing the cooling benefits of urban greening against its energy costs in desalination-dependent cities. Jeddah is the case study.
+Jeddah plants trees to cool down, but the water for those trees largely comes from desalination, and that costs energy. I wanted to know if the trade is worth it, so I built a framework in Python and Google Earth Engine to measure it from Landsat images.
 
-- **Model:** XGBoost land surface temperature model on Landsat 8, scored with spatial cross-validation (R² 0.795 on 19,650 cells) and benchmarked against random forest, gradient boosting and linear regression
-- **Measured cooling:** a matched-contrast benchmark finds −1.18 °C per greened pixel outside the built-up area, checked against an emissivity re-retrieval, alternative NDVI thresholds and a simulation of the sensor's thermal footprint
-- **Honest predictions:** counterfactual gates test whether the model's predicted greening effects hold up, and report where they do not
-- **Trade-offs:** the Normalized Environmental Gain Index (NEGI), with its assumptions stated, plus a water–energy ledger: each degree of measured cooling carries about 2.9–5.3 MWh per year of desalination energy under central assumptions
-- **Reproducible:** archived on Zenodo with code, Earth Engine exports, figures, tables, a reproduction guide and citation metadata
+What it found: each greened pixel outside the built-up area cools the ground by about 1.18 °C, and that result held up under the robustness checks I ran on it. The surprise was the machine learning side. My XGBoost temperature model scored R² 0.795 in spatial cross-validation, which looks great, but it still got the cooling from planting wrong by up to 7.2 °C. So Wahaj has gates that test the model before anyone uses it, and blocks it where it can't be trusted. Each degree of cooling also comes with a water and energy bill (about 2.9–5.3 MWh a year of desalination), so a city can see the real cost.
+
+Wahaj won three international special awards at SIIF 2026 in Seoul, including the NRCT Gold Medal for Best International Invention. Everything is archived on Zenodo so anyone can rerun it.
 
 <p>
   <a href="https://doi.org/10.5281/zenodo.23168529"><img src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.23168529-2fbf71?style=flat-square&labelColor=2a0a20" alt="DOI"></a>
@@ -87,12 +80,9 @@ A reproducible machine learning framework, in Python and Google Earth Engine, fo
 
 <a href="https://github.com/nelmkt/Smart-Bin-Aykah"><img align="right" width="220" src="https://raw.githubusercontent.com/nelmkt/Smart-Bin-Aykah/main/images/prototype.jpg" alt="The Aykah smart bin prototype"></a>
 
-A patented, cost-effective, solar-powered IoT smart bin, taken from scientific research on a Sustainable Development Goal problem all the way to a working prototype and a business concept.
+The project that started it all. Aykah is a low-cost, solar-powered smart bin: a Raspberry Pi measures how full it is with an ultrasonic sensor, shows its status on an LCD and LEDs, and filters the air. I surveyed 222 people about how they throw things away, built the prototype myself, and turned it into a business concept.
 
-- **Hardware:** Raspberry Pi with ultrasonic fill sensing, an LCD interface, LED status indicators and air filtration
-- **Research:** a community survey of 222 participants on waste disposal habits and acceptance of smart waste technology
-- **Patent:** the system is protected by a patent
-- **Recognition:** Young Researchers Award (Modern Technologies) at UNCCD COP16, and featured in the [Saudi Gazette](https://saudigazette.com.sa/article/664214/saudi-arabia/how-curiosity-led-a-saudi-teenager-to-develop-a-un-award-winning-smart-waste-management-solution)
+It's patented, won the Young Researchers Award (Modern Technologies) at UNCCD COP16, took bronze at i3EC 2026 in Malaysia, and the [Saudi Gazette](https://saudigazette.com.sa/article/664214/saudi-arabia/how-curiosity-led-a-saudi-teenager-to-develop-a-un-award-winning-smart-waste-management-solution) wrote about it.
 
 <p>
   <img src="https://img.shields.io/badge/Patented-a855e0?style=flat-square" alt="Patented">
@@ -107,6 +97,8 @@ A patented, cost-effective, solar-powered IoT smart bin, taken from scientific r
 <p align="center"><img src="assets/divider.svg" width="600" alt=""></p>
 
 ## Recognition
+
+Everything with a link has proof behind it.
 
 | Year | Recognition | Awarded by |
 | :---: | --- | --- |
@@ -125,10 +117,6 @@ A patented, cost-effective, solar-powered IoT smart bin, taken from scientific r
 | 2024 | [National recognition](https://x.com/NCMKSA/status/1867220237566849266) for Aykah among the selected Young Researchers at UNCCD COP16 | National Center for Meteorology (NCM) |
 | 2024 | National recognition for Aykah | Ministry of Environment, Water and Agriculture (MEWA) |
 | 2022 | [National Mathematics Olympiad, final stage](https://nelmkt.com/proof/math-olympiad-2022.jpg), representing the Western Region | Ministry of Education, Saudi Arabia |
-
-**Competitions and events:** NSMO Mathematical Saudi Olympiad 2022, UNCCD COP16 (United Nations Convention to Combat Desertification) 2024, Consulting Championship 2025 (Aramco), Hackathon Al Hareeq (Ministry of Environment, Water and Agriculture, 2025), The 2nd Scientific Forum (King Abdulaziz University, 2025), 2nd Conference on Sustainability and Quality of Life 2026 (King Abdulaziz University, research paper), Miyahthon 2027 (Saudi Water Authority)
-
-**Current submissions (October 2026):** Global Sustainability Challenge 2026–27 (Stanford Doerr School of Sustainability and partner universities), KAUST Academy Artificial Intelligence Specialization 2026/27 (under review), 2nd International Online Conference on Environments (IOCE 2027, MDPI), WAW Global Sustainability Competition 2026 (Wahaj paper), Wilkes Climate Innovation Prize 2027 (University of Utah), International Grand Invention, Innovation and Design Expo (IGIIDeation 2027, IIUM)
 
 <p align="center"><img src="assets/divider.svg" width="600" alt=""></p>
 
@@ -230,6 +218,8 @@ A patented, cost-effective, solar-powered IoT smart bin, taken from scientific r
 
 ## Community
 
+I like being where things get organised. These days that's mostly tech teams at KAU:
+
 | Role | Where |
 | --- | --- |
 | **Technical Committee Lead** | Waed Students Community, King Abdulaziz University |
@@ -238,7 +228,6 @@ A patented, cost-effective, solar-powered IoT smart bin, taken from scientific r
 | **Vice Leader, Tech Department** | Programming Club KAU, 2027 term |
 | **Vice Leader, Tech Department** | Microsoft Learn Student Ambassadors Club (LSAC), KAU |
 | **CM Experience Member** | Google Developer Groups on Campus, KAU |
-| **Organizer and Event Coordinator** | English Language Olympiad (ELO), KAU |
 | **Project Coordinator, Talks X** | Engineering Day 2027 |
 | **Layout & Design Specialist** | Engineering Day 2027 Planning Department |
 | **Member** | Scientific Research Club, KAU |
@@ -249,8 +238,8 @@ A patented, cost-effective, solar-powered IoT smart bin, taken from scientific r
 
 ## Get in touch
 
-I'm open to research collaboration. The fastest way to reach me is [LinkedIn](https://www.linkedin.com/in/nelmkt/) or [email](mailto:nelly@nelmkt.com), and you can also find me on [X](https://x.com/nelmkt). Or press start at [nelmkt.com](https://nelmkt.com).
+If you're working on something in ML, remote sensing or sustainability and want a collaborator, I'd love to hear about it. [Email](mailto:nelly@nelmkt.com) or [LinkedIn](https://www.linkedin.com/in/nelmkt/) is the quickest way to reach me, and I'm on [X](https://x.com/nelmkt) too. I work in Arabic and English.
 
-I speak Arabic and English.
+Or just go press start at [nelmkt.com](https://nelmkt.com).
 
 <p align="center"><i>stay curious</i></p>
