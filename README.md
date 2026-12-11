@@ -3,7 +3,6 @@
 </p>
 
 <p align="center">
-  <b>Hi, I'm Nelly. I teach machines to read the real world, then I check their homework.</b><br>
   Computer science at King Abdulaziz University (FCIT, Waed track), Jeddah<br>
   Youngest Saudi UN researcher in modern technologies · 9 national and international awards
 </p>
