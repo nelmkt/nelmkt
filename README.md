@@ -5,7 +5,7 @@
 <p align="center">
   <b>Undergraduate researcher merging technology with complex problems to contribute in real-world impact.</b><br>
   Computer Science at King Abdulaziz University, FCIT - Waed Distinctive Excellence track, Jeddah, Saudi Arabia<br>
-  Youngest UN-certified Saudi researcher - 8 national and international recognitions and 4 national and international awards
+  Youngest UN-certified Saudi researcher - 8 national and international recognitions and 7 national and international awards
 </p>
 
 <p align="center">
@@ -111,6 +111,7 @@ A patented, cost-effective, solar-powered IoT smart bin, taken from scientific r
 | Year | Recognition | Awarded by |
 | :---: | --- | --- |
 | — | **Patent** for Aykah, a solar-powered IoT smart waste management system | Inventor: Nelly Almaktoum |
+| 2026 | [**Three international special awards**](https://x.com/nelmkt/status/2130191466756493548) for Wahaj at the Seoul International Invention Fair (SIIF) 2026, including the NRCT Gold Medal for Best International Invention and a Special Medal for Breakthrough Invention; youngest inventor in the King Abdulaziz University delegation | Scientific councils of Taiwan, Hong Kong and Thailand |
 | 2026 | [**Bronze medal**](https://nelmkt.com/proof/i3ec-26-bronze-certificate.jpg), International Invention, Innovation & Entrepreneurship Idea Competition 2026 (i3EC’26), representing King Abdulaziz University with Aykah | Kolej Poly-Tech MARA (KPTM), Malaysia |
 | 2026 | International recognition for Aykah’s bronze-medal entry at i3EC’26 | Malaysia Innovation, Invention & Creativity Association (MIICA) |
 | 2026 | [**Poster finalist**](https://nelmkt.com/proof/kaust-hpcai-finalist.png), student poster session at the Saudi HPC/AI Conference 2026, with “When an Accurate Urban Heat Model Cannot Forecast Greening Effects in Jeddah” (Wahaj) | KAUST |
@@ -125,7 +126,7 @@ A patented, cost-effective, solar-powered IoT smart bin, taken from scientific r
 
 **Competitions and events:** NSMO Mathematical Saudi Olympiad 2022, UNCCD COP16 (United Nations Convention to Combat Desertification) 2024, Consulting Championship 2025 (Aramco), Hackathon Al Hareeq (Ministry of Environment, Water and Agriculture, 2025), The 2nd Scientific Forum (King Abdulaziz University, 2025), 2nd Conference on Sustainability and Quality of Life 2026 (King Abdulaziz University, research paper), Miyahthon 2027 (Saudi Water Authority)
 
-**Current submissions (October 2026):** Seoul International Invention Fair (SIIF) 2026 (nominated by King Abdulaziz University to exhibit Wahaj), Global Sustainability Challenge 2026–27 (Stanford Doerr School of Sustainability and partner universities), KAUST Academy Artificial Intelligence Specialization 2026/27 (under review), 2nd International Online Conference on Environments (IOCE 2027, MDPI), WAW Global Sustainability Competition 2026 (Wahaj paper), Wilkes Climate Innovation Prize 2027 (University of Utah), International Grand Invention, Innovation and Design Expo (IGIIDeation 2027, IIUM)
+**Current submissions (October 2026):** Global Sustainability Challenge 2026–27 (Stanford Doerr School of Sustainability and partner universities), KAUST Academy Artificial Intelligence Specialization 2026/27 (under review), 2nd International Online Conference on Environments (IOCE 2027, MDPI), WAW Global Sustainability Competition 2026 (Wahaj paper), Wilkes Climate Innovation Prize 2027 (University of Utah), International Grand Invention, Innovation and Design Expo (IGIIDeation 2027, IIUM)
 
 <p align="center"><img src="assets/divider.svg" width="600" alt=""></p>
 
