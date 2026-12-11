@@ -5,7 +5,7 @@
 <p align="center">
   <b>Undergraduate researcher merging technology with complex problems to contribute in real-world impact.</b><br>
   Computer Science at King Abdulaziz University, FCIT - Waed Distinctive Excellence track, Jeddah, Saudi Arabia<br>
-  Youngest UN-certified Saudi researcher - 8 national and international recognitions and 7 national and international awards
+  Youngest UN-certified Saudi researcher - 8 national and international recognitions and 9 national and international awards
 </p>
 
 <p align="center">
@@ -111,7 +111,9 @@ A patented, cost-effective, solar-powered IoT smart bin, taken from scientific r
 | Year | Recognition | Awarded by |
 | :---: | --- | --- |
 | — | **Patent** for Aykah, a solar-powered IoT smart waste management system | Inventor: Nelly Almaktoum |
-| 2026 | [**Three international special awards**](https://x.com/nelmkt/status/2130191466756493548) for Wahaj at the Seoul International Invention Fair (SIIF) 2026, including the NRCT Gold Medal for Best International Invention and a Special Medal for Breakthrough Invention; youngest inventor in the King Abdulaziz University delegation | Scientific councils of Taiwan, Hong Kong and Thailand |
+| 2026 | [**NRCT Gold Medal**](https://x.com/nelmkt/status/2130191466756493548) for Best International Invention, awarded to Wahaj at the Seoul International Invention Fair (SIIF) 2026 | National Research Council of Thailand (NRCT) |
+| 2026 | [**Special Medal for Breakthrough Invention**](https://x.com/nelmkt/status/2130191466756493548), awarded to Wahaj at SIIF 2026 | Seoul International Invention Fair 2026 |
+| 2026 | [**International Special Award**](https://x.com/nelmkt/status/2130191466756493548) for excellence in research and invention, for Wahaj at SIIF 2026; youngest inventor in the King Abdulaziz University delegation | Seoul International Invention Fair 2026 |
 | 2026 | [**Bronze medal**](https://nelmkt.com/proof/i3ec-26-bronze-certificate.jpg), International Invention, Innovation & Entrepreneurship Idea Competition 2026 (i3EC’26), representing King Abdulaziz University with Aykah | Kolej Poly-Tech MARA (KPTM), Malaysia |
 | 2026 | International recognition for Aykah’s bronze-medal entry at i3EC’26 | Malaysia Innovation, Invention & Creativity Association (MIICA) |
 | 2026 | [**Poster finalist**](https://nelmkt.com/proof/kaust-hpcai-finalist.png), student poster session at the Saudi HPC/AI Conference 2026, with “When an Accurate Urban Heat Model Cannot Forecast Greening Effects in Jeddah” (Wahaj) | KAUST |
