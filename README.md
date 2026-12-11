@@ -3,9 +3,9 @@
 </p>
 
 <p align="center">
-  <b>Hi, I'm Nelly. I build things that measure the real world and then check whether they're right.</b><br>
-  CS student at King Abdulaziz University (FCIT, Waed track) in Jeddah, Saudi Arabia<br>
-  Youngest UN-certified Saudi researcher - 9 national and international awards
+  <b>Hi, I'm Nelly. I like building things, and then trying hard to prove them wrong.</b><br>
+  Computer science at King Abdulaziz University (FCIT, Waed track), Jeddah<br>
+  Youngest Saudi UN researcher in modern technologies · 9 national and international awards
 </p>
 
 <p align="center">
@@ -25,11 +25,13 @@
 
 ## About me
 
-My first real project was a trash bin. [Aykah](https://github.com/nelmkt/Smart-Bin-Aykah) started as my high school graduation project and turned into a solar-powered smart bin, a patent, and a UN award at COP16 when I was 16. That's when I realised I like the whole loop: finding a problem, building something for it, and then testing it hard enough to know if it actually works.
+It started with a trash bin. In my last year of high school I built [Aykah](https://github.com/nelmkt/Smart-Bin-Aykah), a solar-powered smart bin, for my graduation project. It turned into a patent, and at 16 it got me the UN's Young Researchers Award in Modern Technologies at COP16 in Riyadh, which made me the youngest Saudi UN researcher in that field. I was the youngest of 209 researchers and professors from 36 countries.
 
-Now I study computer science at KAU and most of my time goes into machine learning on real data. [Wahaj](https://github.com/nelmkt/Wahaj-Framework) uses satellite images to measure how much urban trees actually cool a city, and refuses to trust a model that only looks accurate. [Maeen](https://github.com/nelmkt/maeen) listens to sensors inside water pipes and says what's leaking, where, and why.
+What Aykah really taught me is that I love the whole loop: notice a problem, build something for it, then test it until I actually believe it works. Building is the fun part. Testing is where I learn things.
 
-I want to do a Ph.D. and stay in research. When I'm not coding I'm usually drawing or painting, which is also why [my website](https://nelmkt.com) is a playable arcade (there's a normal version too, one click away).
+These days I study computer science at KAU, and most of my time goes into machine learning on messy, real data. [Wahaj](https://github.com/nelmkt/Wahaj-Framework) uses satellite images to measure how much trees really cool Jeddah, and it refuses to trust a model just because the model looks accurate. [Maeen](https://github.com/nelmkt/maeen) listens to sensors inside water pipes and tells you what's leaking, where, and why.
+
+I want to do a Ph.D. and stay in research for as long as they'll let me. Outside of code I draw and paint a lot, which is why [my website](https://nelmkt.com) is a little arcade you can play (there's a normal version too, I promise, one click away).
 
 <p align="center"><img src="assets/divider.svg" width="600" alt=""></p>
 
@@ -39,9 +41,9 @@ I want to do a Ph.D. and stay in research. When I'm not coding I'm usually drawi
 
 <a href="https://github.com/nelmkt/maeen"><img align="right" width="360" src="https://raw.githubusercontent.com/nelmkt/maeen/main/reports/leak_size_sweep.png" alt="Maeen: leak detection and correct pipe segment for every leak size, from under 2% of the flow upward"></a>
 
-My newest project. Maeen watches pressure, flow and water-quality sensors along a pipeline and turns them into a plain answer: what's wrong, where it is, how bad it is, and what to do. The name is the Quranic word for flowing, pure water.
+My newest one. Water pipes leak quietly, and by the time someone notices, a lot of water is gone. Maeen watches pressure, flow and water-quality sensors along a pipeline and gives a plain answer: what's wrong, where, how bad, and what to do about it. The name is the Quranic word for pure, flowing water.
 
-The part I'm proudest of is that it beats the usual threshold rules by a lot: 94.1% accuracy across 6 fault types with 0.3% false alarms on scenarios it never saw (threshold rules get 78.5%). It finds the right pipe segment 99.9% of the time, to within about 110 m on a 5 km line, and catches a typical leak in about 5 minutes. It's a working prototype, trained and stress-tested on a physics-based simulator, with a FastAPI service and an Arabic/English dashboard that explains every alert.
+The numbers I'm proudest of: 94.1% accuracy across 6 fault types with only 0.3% false alarms, on scenarios it never saw in training. The usual threshold rules get 78.5%. It points to the right pipe segment 99.9% of the time, within about 110 m on a 5 km line, and catches a typical leak in about 5 minutes. To be clear, it's a working prototype trained and stress-tested on a physics-based simulator, not a deployed system yet. It has a FastAPI service and an Arabic/English dashboard that explains every alert in words.
 
 <p>
   <a href="https://github.com/nelmkt/maeen/blob/main/reports/EVALUATION.md"><img src="https://img.shields.io/badge/Evaluation%20report-3d9be9?style=flat-square&labelColor=2a0a20" alt="Evaluation report"></a>
@@ -58,11 +60,11 @@ The part I'm proudest of is that it beats the usual threshold rules by a lot: 94
 
 <a href="https://github.com/nelmkt/Wahaj-Framework"><img align="right" width="360" src="https://raw.githubusercontent.com/nelmkt/Wahaj-Framework/v11-framework-ml/figures_r1/fig_r1_dose_contrasts.png" alt="Wahaj: measured land surface temperature change for each number of greened pixels, relative to matched never-vegetated controls"></a>
 
-Jeddah plants trees to cool down, but the water for those trees largely comes from desalination, and that costs energy. I wanted to know if the trade is worth it, so I built a framework in Python and Google Earth Engine to measure it from Landsat images.
+Jeddah plants trees to cool down, but almost every one of them is watered with desalinated seawater, and desalination eats energy. I wanted to know if that trade is actually worth it, so I built a framework in Python and Google Earth Engine to measure it from Landsat images.
 
-What it found: each greened pixel outside the built-up area cools the ground by about 1.18 °C, and that result held up under the robustness checks I ran on it. The surprise was the machine learning side. My XGBoost temperature model scored R² 0.795 in spatial cross-validation, which looks great, but it still got the cooling from planting wrong by up to 7.2 °C. So Wahaj has gates that test the model before anyone uses it, and blocks it where it can't be trusted. Each degree of cooling also comes with a water and energy bill (about 2.9–5.3 MWh a year of desalination), so a city can see the real cost.
+The good news: each greened pixel outside the built-up area cools the ground by about 1.18 °C, and that held up under every robustness check I threw at it. The plot twist was the machine learning. My XGBoost model scored R² 0.795 in spatial cross-validation, which looks great, and it still got the cooling from planting wrong by up to 7.2 °C. That's why Wahaj tests the model against real measurements before anyone is allowed to use it, and blocks it where it can't be trusted. It also puts a bill on every degree of cooling (about 2.9–5.3 MWh a year of desalination), so a city can see what it's really paying.
 
-Wahaj won three international special awards at SIIF 2026 in Seoul, including the NRCT Gold Medal for Best International Invention. Everything is archived on Zenodo so anyone can rerun it.
+Wahaj won three international special awards at SIIF 2026 in Seoul, including the NRCT Gold Medal for Best International Invention. Everything is archived on Zenodo, so anyone can rerun it and check my work.
 
 <p>
   <a href="https://doi.org/10.5281/zenodo.23168529"><img src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.23168529-2fbf71?style=flat-square&labelColor=2a0a20" alt="DOI"></a>
@@ -80,9 +82,9 @@ Wahaj won three international special awards at SIIF 2026 in Seoul, including th
 
 <a href="https://github.com/nelmkt/Smart-Bin-Aykah"><img align="right" width="220" src="https://raw.githubusercontent.com/nelmkt/Smart-Bin-Aykah/main/images/prototype.jpg" alt="The Aykah smart bin prototype"></a>
 
-The project that started it all. Aykah is a low-cost, solar-powered smart bin: a Raspberry Pi measures how full it is with an ultrasonic sensor, shows its status on an LCD and LEDs, and filters the air. I surveyed 222 people about how they throw things away, built the prototype myself, and turned it into a business concept.
+Where it all started. Aykah is a low-cost, solar-powered smart bin: a Raspberry Pi reads how full it is with an ultrasonic sensor, shows the status on an LCD and LEDs, and filters the air around it. Before building anything I surveyed 222 people about how they actually throw things away, then built the prototype myself and turned it into a business concept.
 
-It's patented, won the Young Researchers Award (Modern Technologies) at UNCCD COP16, took bronze at i3EC 2026 in Malaysia, and the [Saudi Gazette](https://saudigazette.com.sa/article/664214/saudi-arabia/how-curiosity-led-a-saudi-teenager-to-develop-a-un-award-winning-smart-waste-management-solution) wrote about it.
+Aykah is the research that recognised me as the youngest Saudi UN researcher in modern technologies, through the Young Researchers Award at UNCCD COP16. It's also patented, took bronze at i3EC 2026 in Malaysia, and the [Saudi Gazette](https://saudigazette.com.sa/article/664214/saudi-arabia/how-curiosity-led-a-saudi-teenager-to-develop-a-un-award-winning-smart-waste-management-solution) wrote a story about it.
 
 <p>
   <img src="https://img.shields.io/badge/Patented-a855e0?style=flat-square" alt="Patented">
@@ -98,7 +100,7 @@ It's patented, won the Young Researchers Award (Modern Technologies) at UNCCD CO
 
 ## Recognition
 
-Everything with a link has proof behind it.
+If it has a link, you can click it and see the proof.
 
 | Year | Recognition | Awarded by |
 | :---: | --- | --- |
@@ -113,7 +115,7 @@ Everything with a link has proof behind it.
 | 2026 | [Certificate of Appreciation](https://nelmkt.com/proof/kau-appreciation.jpg) for distinguished participation in local and international competitions | King Abdulaziz University |
 | 2026 | [Academic Excellence Award 2025–2026](https://nelmkt.com/proof/kau-academic-excellence.jpg), for a GPA of 4.5 or higher across two consecutive semesters | King Abdulaziz University |
 | 2025 | [IEEE Ideation Competition, **3rd place**](https://nelmkt.com/proof/ieee-ideation-effat.jpg) for best technological innovation at the 22nd International Learning and Technology Conference, as presenter and team lead of five | IEEE |
-| 2024 | [**Young Researchers Award, Modern Technologies.**](https://nelmkt.com/proof/unccd-cop16-young-researchers.jpg) Selected by an international panel and received at 16, making me the youngest UN-certified Saudi researcher (youngest of 209 researchers and professors from 36 countries) | United Nations Convention to Combat Desertification (UNCCD COP16) |
+| 2024 | [**Young Researchers Award, Modern Technologies.**](https://nelmkt.com/proof/unccd-cop16-young-researchers.jpg) for Aykah. Selected by an international panel and received at 16, making me the youngest Saudi UN researcher in modern technologies (youngest of 209 researchers and professors from 36 countries) | United Nations Convention to Combat Desertification (UNCCD COP16) |
 | 2024 | [National recognition](https://x.com/NCMKSA/status/1867220237566849266) for Aykah among the selected Young Researchers at UNCCD COP16 | National Center for Meteorology (NCM) |
 | 2024 | National recognition for Aykah | Ministry of Environment, Water and Agriculture (MEWA) |
 | 2022 | [National Mathematics Olympiad, final stage](https://nelmkt.com/proof/math-olympiad-2022.jpg), representing the Western Region | Ministry of Education, Saudi Arabia |
@@ -218,7 +220,7 @@ Everything with a link has proof behind it.
 
 ## Community
 
-I like being where things get organised. These days that's mostly tech teams at KAU:
+I like being in the room where things get planned. Right now that mostly means tech teams at KAU:
 
 | Role | Where |
 | --- | --- |
@@ -238,8 +240,8 @@ I like being where things get organised. These days that's mostly tech teams at 
 
 ## Get in touch
 
-If you're working on something in ML, remote sensing or sustainability and want a collaborator, I'd love to hear about it. [Email](mailto:nelly@nelmkt.com) or [LinkedIn](https://www.linkedin.com/in/nelmkt/) is the quickest way to reach me, and I'm on [X](https://x.com/nelmkt) too. I work in Arabic and English.
+Working on something in ML, remote sensing or sustainability and want another pair of hands? I'd really like to hear about it. [Email](mailto:nelly@nelmkt.com) or [LinkedIn](https://www.linkedin.com/in/nelmkt/) reaches me fastest, and I'm on [X](https://x.com/nelmkt) too. Arabic or English, both are fine.
 
-Or just go press start at [nelmkt.com](https://nelmkt.com).
+Or skip all that and go press start at [nelmkt.com](https://nelmkt.com).
 
 <p align="center"><i>stay curious</i></p>
