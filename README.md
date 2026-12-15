@@ -4,7 +4,7 @@
 
 <p align="center">
   Computer science at King Abdulaziz University (FCIT, Waed track), Jeddah<br>
-  Youngest Saudi UN researcher in modern technologies · 9 national and international awards
+  <b>Youngest Saudi UN Researcher</b>, a title for excellence in research in the technology sector · 9 national and international awards
 </p>
 
 <p align="center">
@@ -24,7 +24,7 @@
 
 ## About me
 
-It started with a trash bin. In my last year of high school I built [Aykah](https://github.com/nelmkt/Smart-Bin-Aykah), a solar-powered smart bin, for my graduation project. It turned into a patent, and at 16 it got me the UN's Young Researchers Award in Modern Technologies at COP16 in Riyadh, which made me the youngest Saudi UN researcher in that field. 
+It started with a trash bin. In my last year of high school I built [Aykah](https://github.com/nelmkt/Smart-Bin-Aykah), a solar-powered smart bin, for my graduation project. It turned into a patent, and at 16 it got me the UN's Young Researchers Award in Modern Technologies at COP16 in Riyadh. Separately, I hold the title of youngest Saudi UN researcher, for excellence in research in the technology sector.
 
 What Aykah really taught me is that I love the whole loop: notice a problem, build something for it, then test it until I actually believe it works. Building is the fun part. Testing is where I learn things.
 
@@ -85,7 +85,7 @@ Wahaj won three international special awards at SIIF 2026 in Seoul, including th
 
 Where it all started: a smart bin I designed and built from scratch. An ultrasonic sensor in the lid times its echo off the waste below, and a Raspberry Pi turns that distance into a live fill level. The Pi drives an LCD and LED indicators so anyone walking up can see the bin's status. The whole thing runs off a solar panel with no mains connection, and an air filter keeps the smell down. Every part is cheap and off the shelf, so it could be deployed in numbers. Before building anything I surveyed 222 people about how they actually throw things away, and their answers shaped the design.
 
-Aykah is the research that recognised me as the youngest Saudi UN researcher in modern technologies, through the Young Researchers Award at UNCCD COP16. It's also patented, took bronze at i3EC 2026 in Malaysia, and the [Saudi Gazette](https://saudigazette.com.sa/article/664214/saudi-arabia/how-curiosity-led-a-saudi-teenager-to-develop-a-un-award-winning-smart-waste-management-solution) wrote a story about it.
+Aykah won me the Young Researchers Award (Modern Technologies) at UNCCD COP16 when I was 16. It's also patented, took bronze at i3EC 2026 in Malaysia, and the [Saudi Gazette](https://saudigazette.com.sa/article/664214/saudi-arabia/how-curiosity-led-a-saudi-teenager-to-develop-a-un-award-winning-smart-waste-management-solution) wrote a story about it.
 
 <p>
   <img src="https://img.shields.io/badge/Patented-a855e0?style=flat-square" alt="Patented">
@@ -105,23 +105,33 @@ Aykah is the research that recognised me as the youngest Saudi UN researcher in 
 
 If it has a link, you can click it and see the proof.
 
-| Year | Recognition | Awarded by |
+### Awards & medals
+
+| Year | Award | Awarded by |
 | :---: | --- | --- |
-| — | **Patent** for Aykah, a solar-powered IoT smart waste management system | Inventor: Nelly Almaktoum |
-| 2026 | [**International Special Award - Thailand**](https://x.com/nelmkt/status/2130191466756493548), with the Gold Medal for Best International Invention, for Wahaj at the Seoul International Invention Fair (SIIF) 2026, representing Saudi Arabia | National Research Council of Thailand (NRCT) |
-| 2026 | [**International Special Award - Taiwan**](https://x.com/nelmkt/status/2130191466756493548), with the Special Medal for Breakthrough Invention, for Wahaj at SIIF 2026, representing Saudi Arabia | Taiwan, SIIF 2026 |
+| 2024 | [**Young Researchers Award, Modern Technologies.**](https://nelmkt.com/proof/unccd-cop16-young-researchers.jpg) for Aykah. Selected by an international panel and received at 16 (youngest of 209 researchers and professors from 36 countries) | United Nations Convention to Combat Desertification (UNCCD COP16) |
+| 2026 | [**International Special Award - Thailand**](https://x.com/nelmkt/status/2130191466756493548) for Wahaj at the Seoul International Invention Fair (SIIF) 2026, representing Saudi Arabia | National Research Council of Thailand (NRCT) |
+| 2026 | [**International Special Award - Taiwan**](https://x.com/nelmkt/status/2130191466756493548) for Wahaj at SIIF 2026, representing Saudi Arabia | Taiwan, SIIF 2026 |
 | 2026 | [**International Special Award - Hong Kong**](https://x.com/nelmkt/status/2130191466756493548) for excellence in research and invention, for Wahaj at SIIF 2026, representing Saudi Arabia; youngest inventor in the King Abdulaziz University delegation | Hong Kong, SIIF 2026 |
+| 2026 | [**Gold Medal for Best International Invention**](https://x.com/nelmkt/status/2130191466756493548), naming Wahaj the best international invention across the participating countries at SIIF 2026, representing Saudi Arabia | National Research Council of Thailand (NRCT) |
+| 2026 | [**Special Medal for Breakthrough Invention**](https://x.com/nelmkt/status/2130191466756493548) for Wahaj at SIIF 2026, representing Saudi Arabia | Taiwan, SIIF 2026 |
 | 2026 | [**Bronze medal**](https://nelmkt.com/proof/i3ec-26-bronze-certificate.jpg), International Invention, Innovation & Entrepreneurship Idea Competition 2026 (i3EC’26), representing King Abdulaziz University with Aykah | Kolej Poly-Tech MARA (KPTM), Malaysia |
-| 2026 | International recognition for Aykah’s bronze-medal entry at i3EC’26 | Malaysia Innovation, Invention & Creativity Association (MIICA) |
-| 2026 | [**Poster finalist**](https://nelmkt.com/proof/kaust-hpcai-finalist.png), student poster session at the Saudi HPC/AI Conference 2026, with “When an Accurate Urban Heat Model Cannot Forecast Greening Effects in Jeddah” (Wahaj) | KAUST |
-| 2026 | [Feature story](https://saudigazette.com.sa/article/664214/saudi-arabia/how-curiosity-led-a-saudi-teenager-to-develop-a-un-award-winning-smart-waste-management-solution) on my journey from curiosity to the award-winning Aykah smart bin | Saudi Gazette |
-| 2026 | [Certificate of Appreciation](https://nelmkt.com/proof/kau-appreciation.jpg) for distinguished participation in local and international competitions | King Abdulaziz University |
-| 2026 | [Academic Excellence Award 2025–2026](https://nelmkt.com/proof/kau-academic-excellence.jpg), for a GPA of 4.5 or higher across two consecutive semesters | King Abdulaziz University |
 | 2025 | [IEEE Ideation Competition, **3rd place**](https://nelmkt.com/proof/ieee-ideation-effat.jpg) for best technological innovation at the 22nd International Learning and Technology Conference, as presenter and team lead of five | IEEE |
-| 2024 | [**Young Researchers Award, Modern Technologies.**](https://nelmkt.com/proof/unccd-cop16-young-researchers.jpg) for Aykah. Selected by an international panel and received at 16, making me the youngest Saudi UN researcher in modern technologies (youngest of 209 researchers and professors from 36 countries) | United Nations Convention to Combat Desertification (UNCCD COP16) |
+| 2026 | [Academic Excellence Award 2025–2026](https://nelmkt.com/proof/kau-academic-excellence.jpg), for a GPA of 4.5 or higher across two consecutive semesters | King Abdulaziz University |
+
+### Honours & recognition
+
+| Year | Honour | Awarded by |
+| :---: | --- | --- |
+| — | **Youngest Saudi UN Researcher**, a title for excellence in research in the technology sector | United Nations |
+| 2026 | [**Poster finalist**](https://nelmkt.com/proof/kaust-hpcai-finalist.png), student poster session at the Saudi HPC/AI Conference 2026, with “When an Accurate Urban Heat Model Cannot Forecast Greening Effects in Jeddah” (Wahaj) | KAUST |
+| 2022 | [National Mathematics Olympiad, final stage](https://nelmkt.com/proof/math-olympiad-2022.jpg), representing the Western Region | Ministry of Education, Saudi Arabia |
+| 2026 | International recognition for Aykah’s bronze-medal entry at i3EC’26 | Malaysia Innovation, Invention & Creativity Association (MIICA) |
 | 2024 | [National recognition](https://x.com/NCMKSA/status/1867220237566849266) for Aykah among the selected Young Researchers at UNCCD COP16 | National Center for Meteorology (NCM) |
 | 2024 | National recognition for Aykah | Ministry of Environment, Water and Agriculture (MEWA) |
-| 2022 | [National Mathematics Olympiad, final stage](https://nelmkt.com/proof/math-olympiad-2022.jpg), representing the Western Region | Ministry of Education, Saudi Arabia |
+| 2026 | [Certificate of Appreciation](https://nelmkt.com/proof/kau-appreciation.jpg) for distinguished participation in local and international competitions | King Abdulaziz University |
+| — | **Patent** for Aykah, a solar-powered IoT smart waste management system | Inventor: Nelly Almaktoum |
+| 2026 | [Feature story](https://saudigazette.com.sa/article/664214/saudi-arabia/how-curiosity-led-a-saudi-teenager-to-develop-a-un-award-winning-smart-waste-management-solution) on my journey from curiosity to the award-winning Aykah smart bin | Saudi Gazette |
 
 <p align="center"><img src="assets/divider.svg" width="600" alt=""></p>
 
