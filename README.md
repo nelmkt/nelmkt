@@ -4,7 +4,7 @@
 
 <p align="center">
   Computer science at King Abdulaziz University (FCIT, Waed track), Jeddah<br>
-  <b>Youngest Saudi UN Researcher</b>, a title for excellence in research in the technology sector · 9 national and international awards
+  <b>Youngest Saudi UN Researcher</b>, a title for excellence in research in the technology sector · **9 national and international awards**, 3 of them medals
 </p>
 
 <p align="center">
