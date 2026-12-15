@@ -140,7 +140,7 @@ If it has a link, you can click it and see the proof.
 | School | Programme | Years |
 | --- | --- | :---: |
 | **King Abdulaziz University** | BS Computer Science, FCIT - Waed Distinctive Excellence track for gifted students | 2025–2030 |
-| **Dar Al Fikr Schools** | American High School Diploma - Mawhiba Alumna | 2022–2025 |
+| **Dar Al Fikr International Schools**, Jeddah | **American High School Diploma** - Mawhiba Alumna | 2022–2025 |
 
 <p align="center"><img src="assets/divider.svg" width="600" alt=""></p>
 
