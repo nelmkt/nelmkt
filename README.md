@@ -4,7 +4,7 @@
 
 <p align="center">
   Computer science at King Abdulaziz University (FCIT, Waed track), Jeddah<br>
-  <b>Youngest Saudi UN Researcher</b>, a title for excellence in research in the technology sector · **18 awards, medals and honours in total**: 9 awards (3 of them medals) and 9 honours
+  <b>Youngest Saudi UN Researcher</b>, a title for excellence in research in the technology sector · **18 awards and honours in total**
 </p>
 
 <p align="center">
@@ -105,7 +105,7 @@ Aykah won me the Young Researchers Award (Modern Technologies) at UNCCD COP16 wh
 
 If it has a link, you can click it and see the proof.
 
-### Awards & medals
+### Awards
 
 | Year | Award | Awarded by |
 | :---: | --- | --- |
