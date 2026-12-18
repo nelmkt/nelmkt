@@ -4,7 +4,7 @@
 
 <p align="center">
   Computer science at King Abdulaziz University (FCIT, Waed track), Jeddah<br>
-  <b>Youngest Saudi UN Researcher</b>, a title for excellence in research in the technology sector · **9 national and international awards**, 3 of them medals
+  <b>Youngest Saudi UN Researcher</b>, a title for excellence in research in the technology sector · **18 awards, medals and honours in total**: 9 awards (3 of them medals) and 9 honours
 </p>
 
 <p align="center">
@@ -123,7 +123,7 @@ If it has a link, you can click it and see the proof.
 
 | Year | Honour | Awarded by |
 | :---: | --- | --- |
-| — | **Youngest Saudi UN Researcher**, a title for excellence in research in the technology sector | UN Open Source Week, UN Headquarters (New York) |
+| 2025 | **Youngest Saudi UN Researcher**, a title for excellence in research in the technology sector | UN Open Source Week, UN Headquarters (New York) |
 | 2026 | [**Poster finalist**](https://nelmkt.com/proof/kaust-hpcai-finalist.png), student poster session at the Saudi HPC/AI Conference 2026, with “When an Accurate Urban Heat Model Cannot Forecast Greening Effects in Jeddah” (Wahaj) | KAUST |
 | 2022 | [National Mathematics Olympiad, final stage](https://nelmkt.com/proof/math-olympiad-2022.jpg), representing the Western Region; also part of the National Science and Mathematics Olympiad (NSMO) with Mawhiba | Ministry of Education, Saudi Arabia |
 | 2026 | International recognition for Aykah’s bronze-medal entry at i3EC’26 | Malaysia Innovation, Invention & Creativity Association (MIICA) |
