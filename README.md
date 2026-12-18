@@ -4,7 +4,7 @@
 
 <p align="center">
   Computer science at King Abdulaziz University (FCIT, Waed track), Jeddah<br>
-  <b>Youngest Saudi UN Researcher</b>, a title for excellence in research in the technology sector · **18 awards and honours in total**
+  <b>Youngest UN-Certified Saudi Researcher</b>, a title for excellence in research in the technology sector · **18 awards and honours in total**
 </p>
 
 <p align="center">
@@ -24,7 +24,7 @@
 
 ## About me
 
-It started with a trash bin. In my last year of high school I built [Aykah](https://github.com/nelmkt/Smart-Bin-Aykah), a solar-powered smart bin, for my graduation project. It turned into a patent, and at 16 it got me the UN's Young Researchers Award in Modern Technologies at COP16 in Riyadh. Separately, I hold the title of youngest Saudi UN researcher, for excellence in research in the technology sector.
+It started with a trash bin. In my last year of high school I built [Aykah](https://github.com/nelmkt/Smart-Bin-Aykah), a solar-powered smart bin, for my graduation project. It turned into a patent, and at 16 it got me the UN's Young Researchers Award in Modern Technologies at COP16 in Riyadh. Separately, I hold the title of youngest UN-certified Saudi researcher, for excellence in research in the technology sector.
 
 What Aykah really taught me is that I love the whole loop: notice a problem, build something for it, then test it until I actually believe it works. Building is the fun part. Testing is where I learn things.
 
@@ -123,7 +123,7 @@ If it has a link, you can click it and see the proof.
 
 | Year | Honour | Awarded by |
 | :---: | --- | --- |
-| 2025 | **Youngest Saudi UN Researcher**, a title for excellence in research in the technology sector | UN Open Source Week, UN Headquarters (New York) |
+| 2025 | **Youngest UN-Certified Saudi Researcher**, a title for excellence in research in the technology sector | UN Open Source Week, UN Headquarters (New York) |
 | 2026 | [**Poster finalist**](https://nelmkt.com/proof/kaust-hpcai-finalist.png), student poster session at the Saudi HPC/AI Conference 2026, with “When an Accurate Urban Heat Model Cannot Forecast Greening Effects in Jeddah” (Wahaj) | KAUST |
 | 2022 | [National Mathematics Olympiad, final stage](https://nelmkt.com/proof/math-olympiad-2022.jpg), representing the Western Region; also part of the National Science and Mathematics Olympiad (NSMO) with Mawhiba | Ministry of Education, Saudi Arabia |
 | 2026 | International recognition for Aykah’s bronze-medal entry at i3EC’26 | Malaysia Innovation, Invention & Creativity Association (MIICA) |
