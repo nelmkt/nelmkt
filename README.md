@@ -24,7 +24,7 @@
 
 ## About me
 
-It started with a trash bin. In my last year of high school I built [Aykah](https://github.com/nelmkt/Smart-Bin-Aykah), a solar-powered smart bin, for my graduation project. It turned into a patent (No. SA49506833), and at 16 it got me the UN's Young Researchers Award in Modern Technologies at COP16 in Riyadh. Separately, I hold the title of youngest UN-certified Saudi researcher, for excellence in research in the technology sector.
+It started with a trash bin. In my last year of high school I built [Aykah](https://github.com/nelmkt/Smart-Bin-Aykah), a solar-powered smart bin. It turned into a patent (No. SA49506833), and at 16 it got me the UN's Young Researchers Award in Modern Technologies at COP16 in Riyadh. Separately, I hold the title of youngest UN-certified Saudi researcher, for excellence in research in the technology sector.
 
 What Aykah really taught me is that I love the whole loop: notice a problem, build something for it, then test it until I actually believe it works. Building is the fun part. Testing is where I learn things.
 
