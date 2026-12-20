@@ -65,7 +65,7 @@ Jeddah plants trees to cool down, but almost every one of them is watered with d
 
 The good news: each greened pixel outside the built-up area cools the ground by about 1.18 °C, and that held up under every robustness check I threw at it. The plot twist was the machine learning. My XGBoost model scored R² 0.795 in spatial cross-validation, which looks great, and it still got the cooling from planting wrong by up to 7.2 °C. That's why Wahaj tests the model against real measurements before anyone is allowed to use it, and blocks it where it can't be trusted. It also puts a bill on every degree of cooling (about 2.9–5.3 MWh a year of desalination), so a city can see what it's really paying.
 
-Wahaj won three international special awards at SIIF 2026 in Seoul, including the NRCT Gold Medal for Best International Invention. Everything is archived on Zenodo, so anyone can rerun it and check my work.
+Wahaj won three international special awards and two medals at SIIF 2026 in Seoul, including the NRCT Gold Medal for Best International Invention. Everything is archived on Zenodo, so anyone can rerun it and check my work.
 
 <p>
   <a href="https://doi.org/10.5281/zenodo.23168529"><img src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.23168529-2fbf71?style=flat-square&labelColor=2a0a20" alt="DOI"></a>
