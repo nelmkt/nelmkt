@@ -4,7 +4,7 @@
 
 <p align="center">
   Computer science at King Abdulaziz University (FCIT, Waed track), Jeddah<br>
-  <b>Youngest UN-Certified Saudi Researcher</b>, a title for excellence in research in the technology sector · **18 awards and honours in total**
+  <b>Youngest UN-Certified Saudi Researcher</b>, a title for excellence in research in the technology sector | <b>18 awards and honours in total</b>
 </p>
 
 <p align="center">
@@ -105,33 +105,33 @@ Aykah won me the Young Researchers Award (Modern Technologies) at UNCCD COP16 wh
 
 If it has a link, you can click it and see the proof.
 
-### Awards
+### Awards & medals
 
 | Year | Award | Awarded by |
 | :---: | --- | --- |
-| 2024 | [**Young Researchers Award, Modern Technologies.**](https://nelmkt.com/proof/unccd-cop16-young-researchers.jpg) for Aykah. Selected by an international panel and received at 16 (youngest of 209 researchers and professors from 36 countries) | United Nations Convention to Combat Desertification (UNCCD COP16) |
+| 2024 | [**Young Researchers Award, Modern Technologies**](https://nelmkt.com/proof/unccd-cop16-young-researchers.jpg) for Aykah. Selected by an international panel and received at 16 (youngest of 209 researchers and professors from 36 countries) | United Nations Convention to Combat Desertification (UNCCD COP16) |
 | 2026 | [**International Special Award - Thailand**](https://x.com/nelmkt/status/2130191466756493548) for Wahaj at the Seoul International Invention Fair (SIIF) 2026, representing Saudi Arabia | National Research Council of Thailand (NRCT) |
 | 2026 | [**International Special Award - Taiwan**](https://x.com/nelmkt/status/2130191466756493548) for Wahaj at SIIF 2026, representing Saudi Arabia | Taiwan, SIIF 2026 |
 | 2026 | [**International Special Award - Hong Kong**](https://x.com/nelmkt/status/2130191466756493548) for excellence in research and invention, for Wahaj at SIIF 2026, representing Saudi Arabia; youngest inventor in the King Abdulaziz University delegation | Hong Kong, SIIF 2026 |
 | 2026 | [**Gold Medal for Best International Invention**](https://x.com/nelmkt/status/2130191466756493548), naming Wahaj the best international invention across the participating countries at SIIF 2026, representing Saudi Arabia | National Research Council of Thailand (NRCT) |
 | 2026 | [**Special Medal for Breakthrough Invention**](https://x.com/nelmkt/status/2130191466756493548) for Wahaj at SIIF 2026, representing Saudi Arabia | Taiwan, SIIF 2026 |
 | 2026 | [**Bronze medal**](https://nelmkt.com/proof/i3ec-26-bronze-certificate.jpg), International Invention, Innovation & Entrepreneurship Idea Competition 2026 (i3EC’26), representing King Abdulaziz University with Aykah | Kolej Poly-Tech MARA (KPTM), Malaysia |
-| 2025 | [IEEE Ideation Competition, **3rd place**](https://nelmkt.com/proof/ieee-ideation-effat.jpg) for best technological innovation at the 22nd International Learning and Technology Conference, as presenter and team lead of five | IEEE |
 | 2026 | [Academic Excellence Award 2025–2026](https://nelmkt.com/proof/kau-academic-excellence.jpg), for a GPA of 4.5 or higher across two consecutive semesters | King Abdulaziz University |
+| 2025 | [IEEE Ideation Competition, **3rd place**](https://nelmkt.com/proof/ieee-ideation-effat.jpg) for best technological innovation at the 22nd International Learning and Technology Conference, as presenter and team lead of five | IEEE |
 
 ### Honours & recognition
 
 | Year | Honour | Awarded by |
 | :---: | --- | --- |
-| 2025 | **Youngest UN-Certified Saudi Researcher**, a title for excellence in research in the technology sector | UN Open Source Week, UN Headquarters (New York) |
 | 2026 | [**Poster finalist**](https://nelmkt.com/proof/kaust-hpcai-finalist.png), student poster session at the Saudi HPC/AI Conference 2026, with “When an Accurate Urban Heat Model Cannot Forecast Greening Effects in Jeddah” (Wahaj) | KAUST |
-| 2022 | [National Mathematics Olympiad, final stage](https://nelmkt.com/proof/math-olympiad-2022.jpg), representing the Western Region; also part of the National Science and Mathematics Olympiad (NSMO) with Mawhiba | Ministry of Education, Saudi Arabia |
 | 2026 | International recognition for Aykah’s bronze-medal entry at i3EC’26 | Malaysia Innovation, Invention & Creativity Association (MIICA) |
-| 2024 | [National recognition](https://x.com/NCMKSA/status/1867220237566849266) for Aykah among the selected Young Researchers at UNCCD COP16 | National Center for Meteorology (NCM) |
-| 2024 | National recognition for Aykah | Ministry of Environment, Water and Agriculture (MEWA) |
 | 2026 | [Certificate of Appreciation](https://nelmkt.com/proof/kau-appreciation.jpg) for distinguished participation in local and international competitions | King Abdulaziz University |
 | SA49506833 | **Patent** for Aykah, a solar-powered IoT smart waste management system | Inventor: Nelly Almaktoum |
 | 2026 | [Feature story](https://saudigazette.com.sa/article/664214/saudi-arabia/how-curiosity-led-a-saudi-teenager-to-develop-a-un-award-winning-smart-waste-management-solution) on my journey from curiosity to the award-winning Aykah smart bin | Saudi Gazette |
+| 2025 | **Youngest UN-Certified Saudi Researcher**, a title for excellence in research in the technology sector | UN Open Source Week, UN Headquarters (New York) |
+| 2024 | [National recognition](https://x.com/NCMKSA/status/1867220237566849266) for Aykah among the selected Young Researchers at UNCCD COP16 | National Center for Meteorology (NCM) |
+| 2024 | National recognition for Aykah | Ministry of Environment, Water and Agriculture (MEWA) |
+| 2022 | [National Mathematics Olympiad, final stage](https://nelmkt.com/proof/math-olympiad-2022.jpg), representing the Western Region; also part of the National Science and Mathematics Olympiad (NSMO) with Mawhiba | Ministry of Education, Saudi Arabia |
 
 <p align="center"><img src="assets/divider.svg" width="600" alt=""></p>
 
@@ -159,6 +159,7 @@ If it has a link, you can click it and see the proof.
 **Working knowledge**
 
 <p>
+  <img src="https://img.shields.io/badge/SQL-ff8a3d?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQL">
   <img src="https://img.shields.io/badge/C++-ff8a3d?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++">
   <img src="https://img.shields.io/badge/C%23-ff8a3d?style=for-the-badge&logo=dotnet&logoColor=white" alt="C#">
   <img src="https://img.shields.io/badge/Java-ff8a3d?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">
@@ -177,6 +178,7 @@ If it has a link, you can click it and see the proof.
   <img src="https://img.shields.io/badge/Explainable%20AI-f2c12e?style=for-the-badge" alt="Explainable AI">
   <img src="https://img.shields.io/badge/MLOps-f2c12e?style=for-the-badge" alt="MLOps">
   <img src="https://img.shields.io/badge/Matplotlib-f2c12e?style=for-the-badge" alt="Matplotlib">
+  <img src="https://img.shields.io/badge/Physics--based%20simulation-f2c12e?style=for-the-badge" alt="Physics-based simulation">
 </p>
 
 **Remote sensing**
@@ -186,25 +188,20 @@ If it has a link, you can click it and see the proof.
   <img src="https://img.shields.io/badge/Landsat%208%20Collection%202-2fbf71?style=for-the-badge" alt="Landsat 8 Collection 2">
 </p>
 
-**Front end**
+**Web development**
 
 <p>
   <img src="https://img.shields.io/badge/HTML-3d9be9?style=for-the-badge&logo=html5&logoColor=white" alt="HTML">
   <img src="https://img.shields.io/badge/CSS-3d9be9?style=for-the-badge&logo=css&logoColor=white" alt="CSS">
-  <img src="https://img.shields.io/badge/JavaScript-3d9be9?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript">
-  <img src="https://img.shields.io/badge/TypeScript-3d9be9?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
+  <img src="https://img.shields.io/badge/React-3d9be9?style=for-the-badge&logo=react&logoColor=white" alt="React">
   <img src="https://img.shields.io/badge/Next.js-3d9be9?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js">
-</p>
-
-**Back end**
-
-<p>
-  <img src="https://img.shields.io/badge/Python-6e62e5?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/Ruby-6e62e5?style=for-the-badge&logo=ruby&logoColor=white" alt="Ruby">
-  <img src="https://img.shields.io/badge/Rust-6e62e5?style=for-the-badge&logo=rust&logoColor=white" alt="Rust">
-  <img src="https://img.shields.io/badge/Node.js-6e62e5?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js">
-  <img src="https://img.shields.io/badge/FastAPI%20%26%20REST%20APIs-6e62e5?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI & REST APIs">
-  <img src="https://img.shields.io/badge/Pydantic-6e62e5?style=for-the-badge&logo=pydantic&logoColor=white" alt="Pydantic">
+  <img src="https://img.shields.io/badge/Tailwind%20CSS-3d9be9?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS">
+  <img src="https://img.shields.io/badge/Node.js-3d9be9?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js">
+  <img src="https://img.shields.io/badge/FastAPI%20%26%20REST%20APIs-3d9be9?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI & REST APIs">
+  <img src="https://img.shields.io/badge/Pydantic-3d9be9?style=for-the-badge&logo=pydantic&logoColor=white" alt="Pydantic">
+  <img src="https://img.shields.io/badge/WebSockets-3d9be9?style=for-the-badge" alt="WebSockets">
+  <img src="https://img.shields.io/badge/SQLite-3d9be9?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite">
+  <img src="https://img.shields.io/badge/Arabic%20RTL%20interfaces-3d9be9?style=for-the-badge" alt="Arabic RTL interfaces">
 </p>
 
 **Tools**
@@ -213,6 +210,7 @@ If it has a link, you can click it and see the proof.
   <img src="https://img.shields.io/badge/Git-ff4f9a?style=for-the-badge&logo=git&logoColor=white" alt="Git">
   <img src="https://img.shields.io/badge/Docker-ff4f9a?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
   <img src="https://img.shields.io/badge/GitHub%20Actions-ff4f9a?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions">
+  <img src="https://img.shields.io/badge/GitHub%20Pages-ff4f9a?style=for-the-badge&logo=githubpages&logoColor=white" alt="GitHub Pages">
   <img src="https://img.shields.io/badge/pytest-ff4f9a?style=for-the-badge&logo=pytest&logoColor=white" alt="pytest">
   <img src="https://img.shields.io/badge/MATLAB-ff4f9a?style=for-the-badge" alt="MATLAB">
 </p>
@@ -226,7 +224,7 @@ If it has a link, you can click it and see the proof.
   <img src="https://img.shields.io/badge/LCD%20%26%20LED%20interfaces-a855e0?style=for-the-badge" alt="LCD and LED interfaces">
   <img src="https://img.shields.io/badge/Solar%20power%20systems-a855e0?style=for-the-badge" alt="Solar power systems">
   <img src="https://img.shields.io/badge/IoT%20prototyping-a855e0?style=for-the-badge" alt="IoT prototyping">
-  <img src="https://img.shields.io/badge/Skeleton%20prototyping-a855e0?style=for-the-badge" alt="Skeleton prototyping">
+  <img src="https://img.shields.io/badge/Rapid%20prototyping-a855e0?style=for-the-badge" alt="Rapid prototyping">
 </p>
 
 <p align="center"><img src="assets/divider.svg" width="600" alt=""></p>
