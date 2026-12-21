@@ -15,6 +15,12 @@
 </p>
 
 <p align="center">
+  <img src="https://komarev.com/ghpvc/?username=nelmkt&style=flat-square&color=ff4f9a&label=profile%20views" alt="Profile views">
+  <a href="https://github.com/nelmkt?tab=followers"><img src="https://img.shields.io/github/followers/nelmkt?style=flat-square&color=ff8a3d&labelColor=2a0a20&logo=github" alt="Followers"></a>
+  <a href="https://github.com/nelmkt?tab=repositories"><img src="https://img.shields.io/github/stars/nelmkt?style=flat-square&color=f2c12e&labelColor=2a0a20&label=stars" alt="Stars"></a>
+</p>
+
+<p align="center">
   <a href="https://orcid.org/0009-0007-9887-0280"><img src="https://img.shields.io/badge/ORCID-0009--0007--9887--0280-3d9be9?style=flat-square&logo=orcid&logoColor=white&labelColor=2a0a20" alt="ORCID"></a>
   <a href="https://scholar.google.com/citations?user=MAgd-b0AAAAJ"><img src="https://img.shields.io/badge/Google%20Scholar-Nelly%20F.%20Almaktoum-6e62e5?style=flat-square&logo=googlescholar&logoColor=white&labelColor=2a0a20" alt="Google Scholar"></a>
   <a href="https://www.researchgate.net/profile/Nelly-Almaktoum"><img src="https://img.shields.io/badge/ResearchGate-Nelly--Almaktoum-a855e0?style=flat-square&logo=researchgate&logoColor=white&labelColor=2a0a20" alt="ResearchGate"></a>
