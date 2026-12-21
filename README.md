@@ -15,12 +15,6 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=nelmkt&style=flat-square&color=ff4f9a&label=profile%20views" alt="Profile views">
-  <a href="https://github.com/nelmkt?tab=followers"><img src="https://img.shields.io/github/followers/nelmkt?style=flat-square&color=ff8a3d&labelColor=2a0a20&logo=github" alt="Followers"></a>
-  <a href="https://github.com/nelmkt?tab=repositories"><img src="https://img.shields.io/github/stars/nelmkt?style=flat-square&color=f2c12e&labelColor=2a0a20&label=stars" alt="Stars"></a>
-</p>
-
-<p align="center">
   <a href="https://orcid.org/0009-0007-9887-0280"><img src="https://img.shields.io/badge/ORCID-0009--0007--9887--0280-3d9be9?style=flat-square&logo=orcid&logoColor=white&labelColor=2a0a20" alt="ORCID"></a>
   <a href="https://scholar.google.com/citations?user=MAgd-b0AAAAJ"><img src="https://img.shields.io/badge/Google%20Scholar-Nelly%20F.%20Almaktoum-6e62e5?style=flat-square&logo=googlescholar&logoColor=white&labelColor=2a0a20" alt="Google Scholar"></a>
   <a href="https://www.researchgate.net/profile/Nelly-Almaktoum"><img src="https://img.shields.io/badge/ResearchGate-Nelly--Almaktoum-a855e0?style=flat-square&logo=researchgate&logoColor=white&labelColor=2a0a20" alt="ResearchGate"></a>
@@ -53,8 +47,6 @@ On scenarios it never saw in training, it identifies 6 fault types with 94.1% ac
   <img src="https://img.shields.io/badge/Python-3d9be9?style=flat-square&logo=python&logoColor=white" alt="Python">
   <img src="https://img.shields.io/badge/scikit--learn-3d9be9?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn">
   <img src="https://img.shields.io/badge/Anomaly%20detection-3d9be9?style=flat-square" alt="Anomaly detection">
-  <img src="https://img.shields.io/badge/FastAPI-3d9be9?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI">
-  <img src="https://img.shields.io/badge/Docker-3d9be9?style=flat-square&logo=docker&logoColor=white" alt="Docker">
 </p>
 
 <br clear="right">
@@ -74,9 +66,6 @@ Wahaj won three international special awards and two medals at SIIF 2026 in Seou
   <a href="https://github.com/nelmkt/Wahaj-Framework/releases/latest"><img src="https://img.shields.io/github/v/release/nelmkt/Wahaj-Framework?style=flat-square&color=2fbf71&labelColor=2a0a20" alt="Latest release"></a>
   <img src="https://img.shields.io/badge/Python-2fbf71?style=flat-square&logo=python&logoColor=white" alt="Python">
   <img src="https://img.shields.io/badge/XGBoost-2fbf71?style=flat-square" alt="XGBoost">
-  <img src="https://img.shields.io/badge/Google%20Earth%20Engine-2fbf71?style=flat-square&logo=googleearthengine&logoColor=white" alt="Google Earth Engine">
-  <img src="https://img.shields.io/badge/Landsat%208-2fbf71?style=flat-square" alt="Landsat 8">
-  <img src="https://img.shields.io/badge/Spatial%20statistics-2fbf71?style=flat-square" alt="Spatial statistics">
 </p>
 
 <br clear="right">
@@ -94,9 +83,6 @@ It won the Young Researchers Award (Modern Technologies) at UNCCD COP16 when I w
   <img src="https://img.shields.io/badge/IoT-a855e0?style=flat-square" alt="IoT">
   <img src="https://img.shields.io/badge/Raspberry%20Pi-a855e0?style=flat-square&logo=raspberrypi&logoColor=white" alt="Raspberry Pi">
   <img src="https://img.shields.io/badge/Solar%20power-a855e0?style=flat-square" alt="Solar power">
-  <img src="https://img.shields.io/badge/Ultrasonic%20sensing-a855e0?style=flat-square" alt="Ultrasonic sensing">
-  <img src="https://img.shields.io/badge/Embedded%20systems-a855e0?style=flat-square" alt="Embedded systems">
-  <img src="https://img.shields.io/badge/Rapid%20prototyping-a855e0?style=flat-square" alt="Rapid prototyping">
 </p>
 
 <br clear="right">
@@ -141,93 +127,30 @@ Linked entries go to the certificate or announcement.
 
 | School | Programme | Years |
 | --- | --- | :---: |
-| **King Abdulaziz University** | BS Computer Science, FCIT - Waed Distinctive Excellence track for gifted students | 2025–2030 |
+- **King Abdulaziz University:** BS Computer Science, FCIT - Waed Distinctive Excellence track for gifted students | 2025–2030
 | **Dar Al Fikr International Schools**, Jeddah | **American High School Diploma** - Mawhiba Alumna | 2022–2025 |
 
 <p align="center"><img src="assets/divider.svg" width="600" alt=""></p>
 
 ## Technical skills
 
-**Languages**
-
 <p>
-  <img src="https://img.shields.io/badge/Python-ff4f9a?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/Rust-ff4f9a?style=for-the-badge&logo=rust&logoColor=white" alt="Rust">
-  <img src="https://img.shields.io/badge/Ruby-ff4f9a?style=for-the-badge&logo=ruby&logoColor=white" alt="Ruby">
-  <img src="https://img.shields.io/badge/TypeScript-ff4f9a?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
-  <img src="https://img.shields.io/badge/JavaScript-ff4f9a?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Python-ff4f9a?style=for-the-badge&logo=python&logoColor=white&labelColor=2a0a20" alt="Python">
+  <img src="https://img.shields.io/badge/TypeScript-ff4f9a?style=for-the-badge&logo=typescript&logoColor=white&labelColor=2a0a20" alt="TypeScript">
+  <img src="https://img.shields.io/badge/JavaScript-ff4f9a?style=for-the-badge&logo=javascript&logoColor=white&labelColor=2a0a20" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Rust-ff4f9a?style=for-the-badge&logo=rust&logoColor=white&labelColor=2a0a20" alt="Rust">
+  <img src="https://img.shields.io/badge/Ruby-ff4f9a?style=for-the-badge&logo=ruby&logoColor=white&labelColor=2a0a20" alt="Ruby">
+  <img src="https://img.shields.io/badge/SQL-ff4f9a?style=for-the-badge&logo=sqlite&logoColor=white&labelColor=2a0a20" alt="SQL">
+  <img src="https://img.shields.io/badge/C++-ff4f9a?style=for-the-badge&logo=cplusplus&logoColor=white&labelColor=2a0a20" alt="C++">
+  <img src="https://img.shields.io/badge/C%23-ff4f9a?style=for-the-badge&logo=dotnet&logoColor=white&labelColor=2a0a20" alt="C#">
+  <img src="https://img.shields.io/badge/Java-ff4f9a?style=for-the-badge&logo=openjdk&logoColor=white&labelColor=2a0a20" alt="Java">
 </p>
 
-**Working knowledge**
-
-<p>
-  <img src="https://img.shields.io/badge/SQL-ff8a3d?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQL">
-  <img src="https://img.shields.io/badge/C++-ff8a3d?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++">
-  <img src="https://img.shields.io/badge/C%23-ff8a3d?style=for-the-badge&logo=dotnet&logoColor=white" alt="C#">
-  <img src="https://img.shields.io/badge/Java-ff8a3d?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">
-</p>
-
-**ML engineering and data**
-
-<p>
-  <img src="https://img.shields.io/badge/XGBoost-f2c12e?style=for-the-badge" alt="XGBoost">
-  <img src="https://img.shields.io/badge/scikit--learn-f2c12e?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn">
-  <img src="https://img.shields.io/badge/PyTorch-f2c12e?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch">
-  <img src="https://img.shields.io/badge/pandas-f2c12e?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas">
-  <img src="https://img.shields.io/badge/NumPy-f2c12e?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy">
-  <img src="https://img.shields.io/badge/Spatial%20cross--validation-f2c12e?style=for-the-badge" alt="Spatial cross-validation">
-  <img src="https://img.shields.io/badge/Anomaly%20detection-f2c12e?style=for-the-badge" alt="Anomaly detection">
-  <img src="https://img.shields.io/badge/Explainable%20AI-f2c12e?style=for-the-badge" alt="Explainable AI">
-  <img src="https://img.shields.io/badge/MLOps-f2c12e?style=for-the-badge" alt="MLOps">
-  <img src="https://img.shields.io/badge/Matplotlib-f2c12e?style=for-the-badge" alt="Matplotlib">
-  <img src="https://img.shields.io/badge/Physics--based%20simulation-f2c12e?style=for-the-badge" alt="Physics-based simulation">
-</p>
-
-**Remote sensing**
-
-<p>
-  <img src="https://img.shields.io/badge/Google%20Earth%20Engine-2fbf71?style=for-the-badge&logo=googleearthengine&logoColor=white" alt="Google Earth Engine">
-  <img src="https://img.shields.io/badge/Landsat%208%20Collection%202-2fbf71?style=for-the-badge" alt="Landsat 8 Collection 2">
-</p>
-
-**Web development**
-
-<p>
-  <img src="https://img.shields.io/badge/HTML-3d9be9?style=for-the-badge&logo=html5&logoColor=white" alt="HTML">
-  <img src="https://img.shields.io/badge/CSS-3d9be9?style=for-the-badge&logo=css&logoColor=white" alt="CSS">
-  <img src="https://img.shields.io/badge/React-3d9be9?style=for-the-badge&logo=react&logoColor=white" alt="React">
-  <img src="https://img.shields.io/badge/Next.js-3d9be9?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js">
-  <img src="https://img.shields.io/badge/Tailwind%20CSS-3d9be9?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS">
-  <img src="https://img.shields.io/badge/Node.js-3d9be9?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js">
-  <img src="https://img.shields.io/badge/FastAPI%20%26%20REST%20APIs-3d9be9?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI & REST APIs">
-  <img src="https://img.shields.io/badge/Pydantic-3d9be9?style=for-the-badge&logo=pydantic&logoColor=white" alt="Pydantic">
-  <img src="https://img.shields.io/badge/WebSockets-3d9be9?style=for-the-badge" alt="WebSockets">
-  <img src="https://img.shields.io/badge/SQLite-3d9be9?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite">
-  <img src="https://img.shields.io/badge/Arabic%20RTL%20interfaces-3d9be9?style=for-the-badge" alt="Arabic RTL interfaces">
-</p>
-
-**Tools**
-
-<p>
-  <img src="https://img.shields.io/badge/Git-ff4f9a?style=for-the-badge&logo=git&logoColor=white" alt="Git">
-  <img src="https://img.shields.io/badge/Docker-ff4f9a?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
-  <img src="https://img.shields.io/badge/GitHub%20Actions-ff4f9a?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions">
-  <img src="https://img.shields.io/badge/GitHub%20Pages-ff4f9a?style=for-the-badge&logo=githubpages&logoColor=white" alt="GitHub Pages">
-  <img src="https://img.shields.io/badge/pytest-ff4f9a?style=for-the-badge&logo=pytest&logoColor=white" alt="pytest">
-  <img src="https://img.shields.io/badge/MATLAB-ff4f9a?style=for-the-badge" alt="MATLAB">
-</p>
-
-**Hardware**
-
-<p>
-  <img src="https://img.shields.io/badge/Raspberry%20Pi-a855e0?style=for-the-badge&logo=raspberrypi&logoColor=white" alt="Raspberry Pi">
-  <img src="https://img.shields.io/badge/Embedded%20systems-a855e0?style=for-the-badge" alt="Embedded systems">
-  <img src="https://img.shields.io/badge/Ultrasonic%20sensors-a855e0?style=for-the-badge" alt="Ultrasonic sensors">
-  <img src="https://img.shields.io/badge/LCD%20%26%20LED%20interfaces-a855e0?style=for-the-badge" alt="LCD and LED interfaces">
-  <img src="https://img.shields.io/badge/Solar%20power%20systems-a855e0?style=for-the-badge" alt="Solar power systems">
-  <img src="https://img.shields.io/badge/IoT%20prototyping-a855e0?style=for-the-badge" alt="IoT prototyping">
-  <img src="https://img.shields.io/badge/Rapid%20prototyping-a855e0?style=for-the-badge" alt="Rapid prototyping">
-</p>
+- **Machine learning:** XGBoost, scikit-learn, PyTorch, pandas, NumPy, Matplotlib, spatial cross-validation, anomaly detection, explainable AI, drift monitoring, physics-based simulation
+- **Remote sensing:** Google Earth Engine, Landsat 8 Collection 2
+- **Web:** HTML, CSS, React, Next.js, Tailwind CSS, Node.js, FastAPI, Pydantic, WebSockets, SQLite, Arabic RTL interfaces
+- **Tools:** Git, Docker, GitHub Actions, GitHub Pages, pytest, MATLAB
+- **Hardware:** Raspberry Pi, embedded systems, ultrasonic sensors, LCD & LED interfaces, solar power systems, IoT and rapid prototyping
 
 <p align="center"><img src="assets/divider.svg" width="600" alt=""></p>
 
@@ -237,17 +160,17 @@ Current roles, mostly on tech teams at KAU:
 
 | Role | Where |
 | --- | --- |
-| **Technical Committee Lead** | Waed Students Community, King Abdulaziz University |
-| **Webmaster** | IEEE KAU SB (Female) Research Community, 2027 term |
-| **Member, Tech Department** | IEEE SB KAU, 2027 term |
-| **Vice Leader, Tech Department** | Programming Club KAU, 2027 term |
-| **Vice Leader, Tech Department** | Microsoft Learn Student Ambassadors Club (LSAC), KAU |
-| **CM Experience Member** | Google Developer Groups on Campus, KAU |
-| **Project Coordinator, Talks X** | Engineering Day 2027 |
-| **Layout & Design Specialist** | Engineering Day 2027 Planning Department |
-| **Member** | Scientific Research Club, KAU |
-| **Coordinator** | Annual Waed Workshop 2027 |
-| **Mawhiba Alumna** | National programme for gifted students (classes 2022–2025) |
+- **Technical Committee Lead:** Waed Students Community, King Abdulaziz University
+- **Webmaster:** IEEE KAU SB (Female) Research Community, 2027 term
+- **Member, Tech Department:** IEEE SB KAU, 2027 term
+- **Vice Leader, Tech Department:** Programming Club KAU, 2027 term
+- **Vice Leader, Tech Department:** Microsoft Learn Student Ambassadors Club (LSAC), KAU
+- **CM Experience Member:** Google Developer Groups on Campus, KAU
+- **Project Coordinator, Talks X:** Engineering Day 2027
+- **Layout & Design Specialist:** Engineering Day 2027 Planning Department
+- **Member:** Scientific Research Club, KAU
+- **Coordinator:** Annual Waed Workshop 2027
+- **Mawhiba Alumna:** National programme for gifted students (classes 2022–2025)
 
 <p align="center"><img src="assets/divider.svg" width="600" alt=""></p>
 
