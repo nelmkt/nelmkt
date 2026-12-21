@@ -28,7 +28,7 @@ In my last year of high school I built [Aykah](https://github.com/nelmkt/Smart-B
 
 I study computer science at KAU. Most of my work now is machine learning on environmental and infrastructure data, and a lot of it is checking whether a model's good score holds up outside the test set. [Wahaj](https://github.com/nelmkt/Wahaj-Framework) measures how much greening cools Jeddah using Landsat imagery, and found that an accurate heat model can still get the effect of planting badly wrong. [Maeen](https://github.com/nelmkt/maeen) reads pressure, flow and water-quality sensors on a pipeline and reports the fault type, the pipe segment and how severe it is.
 
-My projects so far are in sustainability, and I'd like to take on engineering and health problems next. I'm planning to do a Ph.D. and work in research. I also play games and draw and paint, which is why [my website](https://nelmkt.com) is a playable arcade, with a plain version if you'd rather just read.
+My projects so far are in sustainability, and I'd like to take on engineering and health problems next. I'm planning to do a Ph.D. and work in research. I also play video games and draw, which is why [my website](https://nelmkt.com) is a playable arcade, with a plain version if you'd rather just read.
 
 <p align="center"><img src="assets/divider.svg" width="600" alt=""></p>
 
