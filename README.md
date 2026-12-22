@@ -24,7 +24,7 @@
 
 ## About me
 
-In my last year of high school I built [Aykah](https://github.com/nelmkt/Smart-Bin-Aykah), a solar-powered smart bin that reports how full it is. It's patented (No. SA49506833), and at 16 it won the UN's Young Researchers Award in Modern Technologies at COP16 in Riyadh. I also hold the title of youngest UN-certified Saudi researcher, for excellence in research in the technology sector.
+In my last year of high school I built [Aykah](https://github.com/nelmkt/Smart-Bin-Aykah), a smart bin with a screen that shows people how to use it. It's patented (No. SA49506833), and at 16 it won the UN's Young Researchers Award in Modern Technologies at COP16 in Riyadh. I also hold the title of youngest UN-certified Saudi researcher, for excellence in research in the technology sector.
 
 I study computer science at KAU. Most of my work now is machine learning on environmental and infrastructure data, and a lot of it is checking whether a model's good score holds up outside the test set. [Wahaj](https://github.com/nelmkt/Wahaj-Framework) measures how much greening cools Jeddah using Landsat imagery, and found that an accurate heat model can still get the effect of planting badly wrong. [Maeen](https://github.com/nelmkt/maeen) reads pressure, flow and water-quality sensors on a pipeline and reports the fault type, the pipe segment and how severe it is.
 
@@ -79,7 +79,7 @@ Wahaj won three international special awards and two medals at SIIF 2026 in Seou
 
 <a href="https://github.com/nelmkt/Smart-Bin-Aykah"><img align="right" width="360" src="https://raw.githubusercontent.com/nelmkt/Smart-Bin-Aykah/main/images/aykah.jpg" alt="The Aykah smart bin: a metal body with a front opening, side vents and the blue leaf logo"></a>
 
-**The bin that runs itself.** Aykah makes its own power from the sun, always knows how full it is, and filters the air around it. A sensor in the lid reads the level without touching the waste, and a screen and lights show it to anyone who walks up. With no wiring, it can stand anywhere outdoors, and its low-cost parts mean it can be made in numbers. I invented and built it in high school, after surveying 222 people about how they throw things away.
+**The bin that shows you how.** I asked 222 people about waste in Jeddah: 72% blamed a lack of public awareness, and 82% backed smarter technology. So I invented a bin with a screen that shows people what to do, designed to run on sunlight, sense how full it is and filter odours. I built the first unit in high school with about 504 SAR of electronics. The screen and lights work, and connecting the sensor, filter and solar power is the next step.
 
 It won the Young Researchers Award (Modern Technologies) at UNCCD COP16 when I was 16, is patented (No. SA49506833), took bronze at i3EC 2026 in Malaysia, and was covered by the [Saudi Gazette](https://saudigazette.com.sa/article/664214/saudi-arabia/how-curiosity-led-a-saudi-teenager-to-develop-a-un-award-winning-smart-waste-management-solution).
 
