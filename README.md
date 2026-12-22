@@ -77,9 +77,9 @@ Wahaj won three international special awards and two medals at SIIF 2026 in Seou
 
 ### [Aykah - آيكة](https://github.com/nelmkt/Smart-Bin-Aykah)
 
-<a href="https://github.com/nelmkt/Smart-Bin-Aykah"><img align="right" width="220" src="https://raw.githubusercontent.com/nelmkt/Smart-Bin-Aykah/main/images/prototype.jpg" alt="The Aykah smart bin prototype"></a>
+<a href="https://github.com/nelmkt/Smart-Bin-Aykah"><img align="right" width="360" src="https://raw.githubusercontent.com/nelmkt/Smart-Bin-Aykah/main/images/aykah.jpg" alt="The Aykah smart bin: a metal body with a front opening, side vents and the blue leaf logo"></a>
 
-A smart bin I designed and built. An ultrasonic sensor in the lid measures the distance to the waste, and a Raspberry Pi turns that into a live fill level shown on an LCD and LED indicators. It runs entirely on a solar panel, has an air filter for odour, and uses cheap off-the-shelf parts so it can be built in numbers. Before designing it, I surveyed 222 people about how they throw things away.
+**The bin that runs itself.** Aykah makes its own power from the sun, always knows how full it is, and filters the air around it. A sensor in the lid reads the level without touching the waste, and a screen and lights show it to anyone who walks up. With no wiring, it can stand anywhere outdoors, and its low-cost parts mean it can be made in numbers. I invented and built it in high school, after surveying 222 people about how they throw things away.
 
 It won the Young Researchers Award (Modern Technologies) at UNCCD COP16 when I was 16, is patented (No. SA49506833), took bronze at i3EC 2026 in Malaysia, and was covered by the [Saudi Gazette](https://saudigazette.com.sa/article/664214/saudi-arabia/how-curiosity-led-a-saudi-teenager-to-develop-a-un-award-winning-smart-waste-management-solution).
 
