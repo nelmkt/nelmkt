@@ -24,7 +24,7 @@
 
 ## About me
 
-In my last year of high school I built [Aykah](https://github.com/nelmkt/Smart-Bin-Aykah), a smart bin with a screen that shows people how to use it. It's patented (No. SA495068330), and at 16 it won the UN's Young Researchers Award in Modern Technologies at COP16 in Riyadh. At UN Open Source Week, held at the United Nations Headquarters in New York in June 2025, I received the title of youngest UN-certified Saudi researcher, for excellence in research in the technology sector.
+In my last year of high school I built [Aykah](https://github.com/nelmkt/Smart-Bin-Aykah), a smart bin with a screen that shows people how to use it. It's patented (No. SA495068330), and at 16 I won the UN's Young Researchers Award in Modern Technologies for it at COP16 in Riyadh. At UN Open Source Week, held at the United Nations Headquarters in New York in June 2025, I received the title of youngest UN-certified Saudi researcher, for excellence in research in the technology sector.
 
 Now I study computer science at KAU and work as an AI/ML and green tech researcher and engineer. I build my projects end to end: the data pipeline, the model, the API and dashboard, and for Aykah the hardware too. Most of it is machine learning on environmental and infrastructure data, and a lot of it is checking whether a model's good score holds up outside the test set. [Wahaj](https://github.com/nelmkt/Wahaj-Framework) measures how much greening cools Jeddah using Landsat imagery, and found that an accurate heat model can still get the effect of planting badly wrong. [Maeen](https://github.com/nelmkt/maeen) reads pressure, flow and water-quality sensors on a pipeline and reports the fault type, the pipe segment and how severe it is.
 
@@ -40,7 +40,7 @@ My projects so far are in sustainability, and I'd like to take on engineering an
 
 Water pipes can leak for a long time before anyone notices. Maeen watches pressure, flow and water-quality sensors along a pipeline and reports what the fault is, where it is, how severe it is and what to do about it. The name is the Quranic word for pure, flowing water.
 
-On scenarios it never saw in training, it identifies 6 fault types with 94.1% accuracy and 0.3% false alarms, against 78.5% for standard threshold rules. It picks the right pipe segment 99.9% of the time, locates faults to within about 110 m on a 5 km line, and typically flags a leak within about 5 minutes. It's a prototype trained and tested on a physics-based simulator, not a deployed system. It comes with a FastAPI service and an Arabic/English dashboard that explains each alert in plain words.
+On scenarios it never saw in training, it tells 5 fault types and normal operation apart with 94.1% accuracy and 0.3% false alarms, against 78.5% for standard threshold rules. It picks the right pipe segment 99.9% of the time, locates faults to within about 110 m on a 5 km line, and typically flags a leak within about 5 minutes. It's a prototype trained and tested on a physics-based simulator, not a deployed system, built by a team of five with me as technical lead and developer. It comes with a FastAPI service and an Arabic/English dashboard that explains each alert in plain words.
 
 <p>
   <a href="https://github.com/nelmkt/maeen/blob/main/reports/EVALUATION.md"><img src="https://img.shields.io/badge/Evaluation%20report-3d9be9?style=flat-square&labelColor=2a0a20" alt="Evaluation report"></a>
@@ -59,7 +59,7 @@ On scenarios it never saw in training, it identifies 6 fault types with 94.1% ac
 
 Jeddah plants trees to cool the city, and nearly all of them are irrigated with desalinated seawater, which takes a lot of energy to produce. Wahaj is a Python and Google Earth Engine framework that measures, from Landsat imagery, how much cooling that greening buys and what it costs.
 
-Each newly greened pixel outside the built-up area cooled the ground by about 1.18 °C, and the result held across every robustness check. The model was a different story: XGBoost scored R² 0.795 in spatial cross-validation and still misestimated the cooling from planting by up to 7.2 °C. So Wahaj checks a model against measured effects before it can be used for planning, and blocks it where it fails. It also attaches a desalination cost to every degree of cooling (about 2.9–5.3 MWh a year).
+Outside the built-up area, the ground cooled by about 1.18 °C per newly greened pixel, and the result held across every robustness check. The model was a different story: XGBoost scored R² 0.795 in spatial cross-validation and still misestimated the cooling from planting by up to 7.2 °C. So Wahaj checks a model against measured effects before it can be used for planning, and blocks it where it fails. It also attaches a desalination cost to every degree of cooling (about 2.9–5.3 MWh a year).
 
 Wahaj won three international special awards and two medals at SIIF 2026 in Seoul, including the NRCT Gold Medal for Best International Invention. The code and data are archived on Zenodo so the results can be reproduced.
 
@@ -77,7 +77,7 @@ Wahaj won three international special awards and two medals at SIIF 2026 in Seou
 
 ### [Aykah - آيكة](https://github.com/nelmkt/Smart-Bin-Aykah)
 
-<a href="https://github.com/nelmkt/Smart-Bin-Aykah"><img align="right" width="360" src="https://raw.githubusercontent.com/nelmkt/Smart-Bin-Aykah/main/images/aykah.jpg" alt="The Aykah smart bin: a metal body with a front opening, side vents and the blue leaf logo"></a>
+<a href="https://github.com/nelmkt/Smart-Bin-Aykah"><img align="right" width="360" src="https://raw.githubusercontent.com/nelmkt/Smart-Bin-Aykah/main/images/aykah.jpg" alt="The Aykah smart bin: a metal body with a front opening, round side lights and the blue leaf logo"></a>
 
 **The bin that shows you how.** I asked 222 people about waste in Jeddah: 72% blamed a lack of public awareness, and 82% backed smarter technology. So I invented a bin with a screen that shows people what to do. It runs on sunlight, senses how full it is and filters odors. I built the first unit in high school with about 504 SAR of electronics. Everything in it works now, and measuring how much it changes what people throw where is the next step.
 
@@ -108,8 +108,8 @@ Linked entries go to the certificate or announcement.
 | 2024 | [**Young Researchers Award, Modern Technologies**](https://nelmkt.com/proof/unccd-cop16-young-researchers.jpg) for Aykah. Selected by an international panel and received at 16 (youngest of 209 researchers and professors from 36 countries) | United Nations Convention to Combat Desertification (UNCCD COP16) |
 | 2026 | [**International Special Award - Thailand**](https://x.com/nelmkt/status/2130191466756493548) for Wahaj at the Seoul International Invention Fair (SIIF) 2026, representing Saudi Arabia | National Research Council of Thailand (NRCT) |
 | 2026 | [**International Special Award - Taiwan**](https://x.com/nelmkt/status/2130191466756493548) for Wahaj at SIIF 2026, representing Saudi Arabia | Taiwan, SIIF 2026 |
-| 2026 | [**International Special Award - Hong Kong**](https://x.com/nelmkt/status/2130191466756493548) for excellence in research and invention, for Wahaj at SIIF 2026, representing Saudi Arabia; youngest inventor in the King Abdulaziz University delegation | Hong Kong, SIIF 2026 |
-| 2026 | [**Gold Medal for Best International Invention**](https://x.com/nelmkt/status/2130191466756493548), naming Wahaj the best international invention across the participating countries at SIIF 2026, representing Saudi Arabia | National Research Council of Thailand (NRCT) |
+| 2026 | [**International Special Award - Hong Kong**](https://x.com/nelmkt/status/2130191466756493548) (Breakthrough Achievement Award) for Wahaj at SIIF 2026, representing Saudi Arabia; youngest inventor in the King Abdulaziz University delegation | Knowledge Transfer Office, Hong Kong Baptist University |
+| 2026 | [**Gold Medal for Best International Invention**](https://x.com/nelmkt/status/2130191466756493548) for Wahaj at SIIF 2026, representing Saudi Arabia | National Research Council of Thailand (NRCT) |
 | 2026 | [**Special Medal for Breakthrough Invention**](https://x.com/nelmkt/status/2130191466756493548) for Wahaj at SIIF 2026, representing Saudi Arabia | Taiwan, SIIF 2026 |
 | 2026 | [**Bronze medal**](https://nelmkt.com/proof/i3ec-26-bronze-certificate.jpg), International Invention, Innovation & Entrepreneurship Idea Competition 2026 (i3EC 2026), representing King Abdulaziz University with Aykah | Kolej Poly-Tech MARA (KPTM), Malaysia |
 | 2026 | [Certificate of Excellence 2025–2026](https://nelmkt.com/proof/kau-academic-excellence.jpg), for a GPA of 4.5 or higher across two consecutive semesters | King Abdulaziz University |
@@ -135,7 +135,7 @@ Linked entries go to the certificate or announcement.
 
 | School | Program | Years |
 | --- | --- | :---: |
-| **King Abdulaziz University** | B.S. Computer Science, FCIT - Waed Distinctive Excellence track for gifted students | 2025–2030 |
+| **King Abdulaziz University** | B.S. Computer Science, FCIT - Waed Distinctive Excellence track for gifted students | 2025–2030 (expected) |
 | **Dar Al Fikr Schools**, Jeddah | **American High School Diploma** - Mawhiba Alumna | 2022–2025 |
 
 <p align="center"><img src="assets/divider.svg" width="600" alt=""></p>
@@ -227,7 +227,7 @@ Linked entries go to the certificate or announcement.
 
 ## Community
 
-Current roles, mostly on tech teams at KAU:
+Roles, mostly on tech teams at KAU:
 
 | Role | Where |
 | --- | --- |
