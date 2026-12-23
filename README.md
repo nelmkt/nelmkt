@@ -112,7 +112,7 @@ Linked entries go to the certificate or announcement.
 | 2026 | [**Gold Medal for Best International Invention**](https://x.com/nelmkt/status/2130191466756493548), naming Wahaj the best international invention across the participating countries at SIIF 2026, representing Saudi Arabia | National Research Council of Thailand (NRCT) |
 | 2026 | [**Special Medal for Breakthrough Invention**](https://x.com/nelmkt/status/2130191466756493548) for Wahaj at SIIF 2026, representing Saudi Arabia | Taiwan, SIIF 2026 |
 | 2026 | [**Bronze medal**](https://nelmkt.com/proof/i3ec-26-bronze-certificate.jpg), International Invention, Innovation & Entrepreneurship Idea Competition 2026 (i3EC’26), representing King Abdulaziz University with Aykah | Kolej Poly-Tech MARA (KPTM), Malaysia |
-| 2026 | [Academic Excellence Award 2025–2026](https://nelmkt.com/proof/kau-academic-excellence.jpg), for a GPA of 4.5 or higher across two consecutive semesters | King Abdulaziz University |
+| 2026 | [Certificate of Excellence 2025–2026](https://nelmkt.com/proof/kau-academic-excellence.jpg), for a GPA of 4.5 or higher across two consecutive semesters | King Abdulaziz University |
 | 2025 | [IEEE Ideation Competition, **3rd place**](https://nelmkt.com/proof/ieee-ideation-effat.jpg) for best technological innovation at the 22nd International Learning and Technology Conference, as presenter and team lead of five | IEEE |
 
 ### Honours & recognition
