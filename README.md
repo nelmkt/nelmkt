@@ -1,10 +1,10 @@
 <p align="center">
-  <a href="https://nelmkt.com"><img src="assets/banner.png" width="100%" alt="Nelly Almaktoum - نيللي المكتوم: AI/ML researcher and engineer, inventor"></a>
+  <a href="https://nelmkt.com"><img src="assets/banner.png" width="100%" alt="Nelly Almaktoum - نيللي المكتوم: AI/ML and green tech researcher and engineer, inventor"></a>
 </p>
 
 <p align="center">
-  AI/ML researcher and engineer, studying computer science at King Abdulaziz University (FCIT, Waed track), Jeddah<br>
-  <b>Youngest UN-Certified Saudi Researcher</b>, a title for excellence in research in the technology sector | <b>18 awards and honours in total</b>
+  AI/ML and green tech researcher and engineer, studying computer science at King Abdulaziz University (FCIT, Waed track), Jeddah<br>
+  <b>Youngest UN-Certified Saudi Researcher</b>, a title for excellence in research in the technology sector | <b>18 awards and honors in total</b>
 </p>
 
 <p align="center">
@@ -24,9 +24,9 @@
 
 ## About me
 
-In my last year of high school I built [Aykah](https://github.com/nelmkt/Smart-Bin-Aykah), a smart bin with a screen that shows people how to use it. It's patented (No. SA495068330), and at 16 it won the UN's Young Researchers Award in Modern Technologies at COP16 in Riyadh. I also hold the title of youngest UN-certified Saudi researcher, for excellence in research in the technology sector.
+In my last year of high school I built [Aykah](https://github.com/nelmkt/Smart-Bin-Aykah), a smart bin with a screen that shows people how to use it. It's patented (No. SA495068330), and at 16 it won the UN's Young Researchers Award in Modern Technologies at COP16 in Riyadh. At UN Open Source Week, held at the United Nations Headquarters in New York in June 2025, I received the title of youngest UN-certified Saudi researcher, for excellence in research in the technology sector.
 
-Now I study computer science at KAU and work as an AI/ML researcher and engineer. I build my projects end to end: the data pipeline, the model, the API and dashboard, and for Aykah the hardware too. Most of it is machine learning on environmental and infrastructure data, and a lot of it is checking whether a model's good score holds up outside the test set. [Wahaj](https://github.com/nelmkt/Wahaj-Framework) measures how much greening cools Jeddah using Landsat imagery, and found that an accurate heat model can still get the effect of planting badly wrong. [Maeen](https://github.com/nelmkt/maeen) reads pressure, flow and water-quality sensors on a pipeline and reports the fault type, the pipe segment and how severe it is.
+Now I study computer science at KAU and work as an AI/ML and green tech researcher and engineer. I build my projects end to end: the data pipeline, the model, the API and dashboard, and for Aykah the hardware too. Most of it is machine learning on environmental and infrastructure data, and a lot of it is checking whether a model's good score holds up outside the test set. [Wahaj](https://github.com/nelmkt/Wahaj-Framework) measures how much greening cools Jeddah using Landsat imagery, and found that an accurate heat model can still get the effect of planting badly wrong. [Maeen](https://github.com/nelmkt/maeen) reads pressure, flow and water-quality sensors on a pipeline and reports the fault type, the pipe segment and how severe it is.
 
 My projects so far are in sustainability, and I'd like to take on engineering and health problems next. I'm planning to do a Ph.D. and work in research. I also play video games and draw, which is why [my website](https://nelmkt.com) is a playable arcade, with a plain version if you'd rather just read.
 
@@ -79,7 +79,7 @@ Wahaj won three international special awards and two medals at SIIF 2026 in Seou
 
 <a href="https://github.com/nelmkt/Smart-Bin-Aykah"><img align="right" width="360" src="https://raw.githubusercontent.com/nelmkt/Smart-Bin-Aykah/main/images/aykah.jpg" alt="The Aykah smart bin: a metal body with a front opening, side vents and the blue leaf logo"></a>
 
-**The bin that shows you how.** I asked 222 people about waste in Jeddah: 72% blamed a lack of public awareness, and 82% backed smarter technology. So I invented a bin with a screen that shows people what to do. It runs on sunlight, senses how full it is and filters odours. I built the first unit in high school with about 504 SAR of electronics. Everything in it works now, and measuring how much it changes what people throw where is the next step.
+**The bin that shows you how.** I asked 222 people about waste in Jeddah: 72% blamed a lack of public awareness, and 82% backed smarter technology. So I invented a bin with a screen that shows people what to do. It runs on sunlight, senses how full it is and filters odors. I built the first unit in high school with about 504 SAR of electronics. Everything in it works now, and measuring how much it changes what people throw where is the next step.
 
 It won the Young Researchers Award (Modern Technologies) at UNCCD COP16 when I was 16, is patented (No. SA495068330), took bronze at i3EC 2026 in Malaysia, and was covered by the [Saudi Gazette](https://saudigazette.com.sa/article/664214/saudi-arabia/how-curiosity-led-a-saudi-teenager-to-develop-a-un-award-winning-smart-waste-management-solution).
 
@@ -111,20 +111,20 @@ Linked entries go to the certificate or announcement.
 | 2026 | [**International Special Award - Hong Kong**](https://x.com/nelmkt/status/2130191466756493548) for excellence in research and invention, for Wahaj at SIIF 2026, representing Saudi Arabia; youngest inventor in the King Abdulaziz University delegation | Hong Kong, SIIF 2026 |
 | 2026 | [**Gold Medal for Best International Invention**](https://x.com/nelmkt/status/2130191466756493548), naming Wahaj the best international invention across the participating countries at SIIF 2026, representing Saudi Arabia | National Research Council of Thailand (NRCT) |
 | 2026 | [**Special Medal for Breakthrough Invention**](https://x.com/nelmkt/status/2130191466756493548) for Wahaj at SIIF 2026, representing Saudi Arabia | Taiwan, SIIF 2026 |
-| 2026 | [**Bronze medal**](https://nelmkt.com/proof/i3ec-26-bronze-certificate.jpg), International Invention, Innovation & Entrepreneurship Idea Competition 2026 (i3EC’26), representing King Abdulaziz University with Aykah | Kolej Poly-Tech MARA (KPTM), Malaysia |
+| 2026 | [**Bronze medal**](https://nelmkt.com/proof/i3ec-26-bronze-certificate.jpg), International Invention, Innovation & Entrepreneurship Idea Competition 2026 (i3EC 2026), representing King Abdulaziz University with Aykah | Kolej Poly-Tech MARA (KPTM), Malaysia |
 | 2026 | [Certificate of Excellence 2025–2026](https://nelmkt.com/proof/kau-academic-excellence.jpg), for a GPA of 4.5 or higher across two consecutive semesters | King Abdulaziz University |
 | 2025 | [IEEE Ideation Competition, **3rd place**](https://nelmkt.com/proof/ieee-ideation-effat.jpg) for best technological innovation at the 22nd International Learning and Technology Conference, as presenter and team lead of five | IEEE |
 
-### Honours & recognition
+### Honors & recognition
 
-| Year | Honour | Awarded by |
+| Year | Honor | Awarded by |
 | :---: | --- | --- |
+| 2025 | **Youngest UN-Certified Saudi Researcher**, a title for excellence in research in the technology sector | UN Open Source Week, UN Headquarters, New York |
 | 2026 | [**Poster finalist**](https://nelmkt.com/proof/kaust-hpcai-finalist.png), student poster session at the Saudi HPC/AI Conference 2026, with “When an Accurate Urban Heat Model Cannot Forecast Greening Effects in Jeddah” (Wahaj) | KAUST |
-| 2026 | International recognition for Aykah’s bronze-medal entry at i3EC’26 | Malaysia Innovation, Invention & Creativity Association (MIICA) |
+| 2026 | International recognition for Aykah’s bronze-medal entry at i3EC 2026 | Malaysia Innovation, Invention & Creativity Association (MIICA) |
 | 2026 | [Certificate of Appreciation](https://nelmkt.com/proof/kau-appreciation.jpg) for distinguished participation in local and international competitions | King Abdulaziz University |
 | SA495068330 | **Patent** for Aykah, a solar-powered IoT smart waste management system | Inventor: Nelly Almaktoum |
 | 2026 | [Feature story](https://saudigazette.com.sa/article/664214/saudi-arabia/how-curiosity-led-a-saudi-teenager-to-develop-a-un-award-winning-smart-waste-management-solution) on my journey from curiosity to the award-winning Aykah smart bin | Saudi Gazette |
-| 2025 | **Youngest UN-Certified Saudi Researcher**, a title for excellence in research in the technology sector | UN Open Source Week, UN Headquarters (New York) |
 | 2024 | [National recognition](https://x.com/NCMKSA/status/1867220237566849266) for Aykah among the selected Young Researchers at UNCCD COP16 | National Center for Meteorology (NCM) |
 | 2024 | National recognition for Aykah | Ministry of Environment, Water and Agriculture (MEWA) |
 | 2022 | [National Mathematics Olympiad, final stage](https://nelmkt.com/proof/math-olympiad-2022.jpg), representing the Western Region; also part of the National Science and Mathematics Olympiad (NSMO) with Mawhiba | Ministry of Education, Saudi Arabia |
@@ -133,9 +133,9 @@ Linked entries go to the certificate or announcement.
 
 ## Education
 
-| School | Programme | Years |
+| School | Program | Years |
 | --- | --- | :---: |
-| **King Abdulaziz University** | BS Computer Science, FCIT - Waed Distinctive Excellence track for gifted students | 2025–2030 |
+| **King Abdulaziz University** | B.S. Computer Science, FCIT - Waed Distinctive Excellence track for gifted students | 2025–2030 |
 | **Dar Al Fikr Schools**, Jeddah | **American High School Diploma** - Mawhiba Alumna | 2022–2025 |
 
 <p align="center"><img src="assets/divider.svg" width="600" alt=""></p>
@@ -177,10 +177,11 @@ Linked entries go to the certificate or announcement.
   <img src="https://img.shields.io/badge/Physics--based%20simulation-f2c12e?style=for-the-badge" alt="Physics-based simulation">
 </p>
 
-**Remote sensing**
+**Green tech**
 
 <p>
   <img src="https://img.shields.io/badge/Google%20Earth%20Engine-2fbf71?style=for-the-badge&logo=googleearthengine&logoColor=white" alt="Google Earth Engine">
+  <img src="https://img.shields.io/badge/Solar%20power%20systems-2fbf71?style=for-the-badge" alt="Solar power systems">
   <img src="https://img.shields.io/badge/Landsat%208%20Collection%202-2fbf71?style=for-the-badge" alt="Landsat 8 Collection 2">
 </p>
 
@@ -218,7 +219,6 @@ Linked entries go to the certificate or announcement.
   <img src="https://img.shields.io/badge/Embedded%20systems-a855e0?style=for-the-badge" alt="Embedded systems">
   <img src="https://img.shields.io/badge/Ultrasonic%20sensors-a855e0?style=for-the-badge" alt="Ultrasonic sensors">
   <img src="https://img.shields.io/badge/LCD%20%26%20LED%20interfaces-a855e0?style=for-the-badge" alt="LCD and LED interfaces">
-  <img src="https://img.shields.io/badge/Solar%20power%20systems-a855e0?style=for-the-badge" alt="Solar power systems">
   <img src="https://img.shields.io/badge/IoT%20prototyping-a855e0?style=for-the-badge" alt="IoT prototyping">
   <img src="https://img.shields.io/badge/Rapid%20prototyping-a855e0?style=for-the-badge" alt="Rapid prototyping">
 </p>
@@ -240,11 +240,11 @@ Current roles, mostly on tech teams at KAU:
 | **Project Coordinator, Talks X** | Engineering Day 2027 |
 | **Layout & Design Specialist** | Engineering Day 2027 Planning Department |
 | **Member** | Scientific Research Club, KAU |
-| **Coordinator** | Annual Waed Workshop 2027 |
-| **Mawhiba Alumna** | National programme for gifted students (classes 2022–2025) |
+| **Coordinator** | Annual Waed Workshop & Introductory Meeting 2027 |
+| **Mawhiba Alumna** | National program for gifted students (classes 2022–2025) |
 
 <p align="center"><img src="assets/divider.svg" width="600" alt=""></p>
 
 ## Get in touch
 
-If you're working on ML, engineering, health, remote sensing or sustainability and need a collaborator, [email](mailto:nelly@nelmkt.com) or [LinkedIn](https://www.linkedin.com/in/nelmkt/) reaches me fastest. I'm also on [X](https://x.com/nelmkt). Arabic or English.
+If you're working on AI/ML, green tech, engineering or health and need a collaborator, [email](mailto:nelly@nelmkt.com) or [LinkedIn](https://www.linkedin.com/in/nelmkt/) reaches me fastest. I'm also on [X](https://x.com/nelmkt). Arabic or English.
