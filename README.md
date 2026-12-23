@@ -1,9 +1,9 @@
 <p align="center">
-  <a href="https://nelmkt.com"><img src="assets/banner.png" width="100%" alt="Nelly Almaktoum - نيللي المكتوم: ML researcher and inventor"></a>
+  <a href="https://nelmkt.com"><img src="assets/banner.png" width="100%" alt="Nelly Almaktoum - نيللي المكتوم: AI/ML researcher and engineer, inventor"></a>
 </p>
 
 <p align="center">
-  Computer science at King Abdulaziz University (FCIT, Waed track), Jeddah<br>
+  AI/ML researcher and engineer, studying computer science at King Abdulaziz University (FCIT, Waed track), Jeddah<br>
   <b>Youngest UN-Certified Saudi Researcher</b>, a title for excellence in research in the technology sector | <b>18 awards and honours in total</b>
 </p>
 
@@ -24,9 +24,9 @@
 
 ## About me
 
-In my last year of high school I built [Aykah](https://github.com/nelmkt/Smart-Bin-Aykah), a smart bin with a screen that shows people how to use it. It's patented (No. SA49506833), and at 16 it won the UN's Young Researchers Award in Modern Technologies at COP16 in Riyadh. I also hold the title of youngest UN-certified Saudi researcher, for excellence in research in the technology sector.
+In my last year of high school I built [Aykah](https://github.com/nelmkt/Smart-Bin-Aykah), a smart bin with a screen that shows people how to use it. It's patented (No. SA495068330), and at 16 it won the UN's Young Researchers Award in Modern Technologies at COP16 in Riyadh. I also hold the title of youngest UN-certified Saudi researcher, for excellence in research in the technology sector.
 
-I study computer science at KAU. Most of my work now is machine learning on environmental and infrastructure data, and a lot of it is checking whether a model's good score holds up outside the test set. [Wahaj](https://github.com/nelmkt/Wahaj-Framework) measures how much greening cools Jeddah using Landsat imagery, and found that an accurate heat model can still get the effect of planting badly wrong. [Maeen](https://github.com/nelmkt/maeen) reads pressure, flow and water-quality sensors on a pipeline and reports the fault type, the pipe segment and how severe it is.
+Now I study computer science at KAU and work as an AI/ML researcher and engineer. I build my projects end to end: the data pipeline, the model, the API and dashboard, and for Aykah the hardware too. Most of it is machine learning on environmental and infrastructure data, and a lot of it is checking whether a model's good score holds up outside the test set. [Wahaj](https://github.com/nelmkt/Wahaj-Framework) measures how much greening cools Jeddah using Landsat imagery, and found that an accurate heat model can still get the effect of planting badly wrong. [Maeen](https://github.com/nelmkt/maeen) reads pressure, flow and water-quality sensors on a pipeline and reports the fault type, the pipe segment and how severe it is.
 
 My projects so far are in sustainability, and I'd like to take on engineering and health problems next. I'm planning to do a Ph.D. and work in research. I also play video games and draw, which is why [my website](https://nelmkt.com) is a playable arcade, with a plain version if you'd rather just read.
 
@@ -79,12 +79,12 @@ Wahaj won three international special awards and two medals at SIIF 2026 in Seou
 
 <a href="https://github.com/nelmkt/Smart-Bin-Aykah"><img align="right" width="360" src="https://raw.githubusercontent.com/nelmkt/Smart-Bin-Aykah/main/images/aykah.jpg" alt="The Aykah smart bin: a metal body with a front opening, side vents and the blue leaf logo"></a>
 
-**The bin that shows you how.** I asked 222 people about waste in Jeddah: 72% blamed a lack of public awareness, and 82% backed smarter technology. So I invented a bin with a screen that shows people what to do, designed to run on sunlight, sense how full it is and filter odours. I built the first unit in high school with about 504 SAR of electronics. The screen and lights work, and connecting the sensor, filter and solar power is the next step.
+**The bin that shows you how.** I asked 222 people about waste in Jeddah: 72% blamed a lack of public awareness, and 82% backed smarter technology. So I invented a bin with a screen that shows people what to do. It runs on sunlight, senses how full it is and filters odours. I built the first unit in high school with about 504 SAR of electronics. Everything in it works now, and measuring how much it changes what people throw where is the next step.
 
-It won the Young Researchers Award (Modern Technologies) at UNCCD COP16 when I was 16, is patented (No. SA49506833), took bronze at i3EC 2026 in Malaysia, and was covered by the [Saudi Gazette](https://saudigazette.com.sa/article/664214/saudi-arabia/how-curiosity-led-a-saudi-teenager-to-develop-a-un-award-winning-smart-waste-management-solution).
+It won the Young Researchers Award (Modern Technologies) at UNCCD COP16 when I was 16, is patented (No. SA495068330), took bronze at i3EC 2026 in Malaysia, and was covered by the [Saudi Gazette](https://saudigazette.com.sa/article/664214/saudi-arabia/how-curiosity-led-a-saudi-teenager-to-develop-a-un-award-winning-smart-waste-management-solution).
 
 <p>
-  <img src="https://img.shields.io/badge/Patent-SA49506833-a855e0?style=flat-square" alt="Patent No. SA49506833">
+  <img src="https://img.shields.io/badge/Patent-SA495068330-a855e0?style=flat-square" alt="Patent No. SA495068330">
   <img src="https://img.shields.io/badge/IoT-a855e0?style=flat-square" alt="IoT">
   <img src="https://img.shields.io/badge/Raspberry%20Pi-a855e0?style=flat-square&logo=raspberrypi&logoColor=white" alt="Raspberry Pi">
   <img src="https://img.shields.io/badge/Solar%20power-a855e0?style=flat-square" alt="Solar power">
@@ -122,7 +122,7 @@ Linked entries go to the certificate or announcement.
 | 2026 | [**Poster finalist**](https://nelmkt.com/proof/kaust-hpcai-finalist.png), student poster session at the Saudi HPC/AI Conference 2026, with “When an Accurate Urban Heat Model Cannot Forecast Greening Effects in Jeddah” (Wahaj) | KAUST |
 | 2026 | International recognition for Aykah’s bronze-medal entry at i3EC’26 | Malaysia Innovation, Invention & Creativity Association (MIICA) |
 | 2026 | [Certificate of Appreciation](https://nelmkt.com/proof/kau-appreciation.jpg) for distinguished participation in local and international competitions | King Abdulaziz University |
-| SA49506833 | **Patent** for Aykah, a solar-powered IoT smart waste management system | Inventor: Nelly Almaktoum |
+| SA495068330 | **Patent** for Aykah, a solar-powered IoT smart waste management system | Inventor: Nelly Almaktoum |
 | 2026 | [Feature story](https://saudigazette.com.sa/article/664214/saudi-arabia/how-curiosity-led-a-saudi-teenager-to-develop-a-un-award-winning-smart-waste-management-solution) on my journey from curiosity to the award-winning Aykah smart bin | Saudi Gazette |
 | 2025 | **Youngest UN-Certified Saudi Researcher**, a title for excellence in research in the technology sector | UN Open Source Week, UN Headquarters (New York) |
 | 2024 | [National recognition](https://x.com/NCMKSA/status/1867220237566849266) for Aykah among the selected Young Researchers at UNCCD COP16 | National Center for Meteorology (NCM) |
@@ -136,7 +136,7 @@ Linked entries go to the certificate or announcement.
 | School | Programme | Years |
 | --- | --- | :---: |
 | **King Abdulaziz University** | BS Computer Science, FCIT - Waed Distinctive Excellence track for gifted students | 2025–2030 |
-| **Dar Al Fikr International Schools**, Jeddah | **American High School Diploma** - Mawhiba Alumna | 2022–2025 |
+| **Dar Al Fikr Schools**, Jeddah | **American High School Diploma** - Mawhiba Alumna | 2022–2025 |
 
 <p align="center"><img src="assets/divider.svg" width="600" alt=""></p>
 
@@ -231,7 +231,7 @@ Current roles, mostly on tech teams at KAU:
 
 | Role | Where |
 | --- | --- |
-| **Technical Committee Lead** | Waed Students Community, King Abdulaziz University |
+| **Technical Team Lead** | Waed Students Community, King Abdulaziz University |
 | **Webmaster** | IEEE KAU SB (Female) Research Community, 2027 term |
 | **Member, Tech Department** | IEEE SB KAU, 2027 term |
 | **Vice Leader, Tech Department** | Programming Club KAU, 2027 term |
