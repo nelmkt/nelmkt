@@ -57,9 +57,9 @@ On scenarios it never saw in training, it tells 5 fault types and normal operati
 
 <a href="https://nelmkt.github.io/Wahaj-Framework/demo/"><img align="right" width="360" src="https://raw.githubusercontent.com/nelmkt/Wahaj-Framework/v11-framework-ml/docs/assets/wahaj_demo.png" alt="The Wahaj interactive demo: measured cooling, model error and the cost of each degree of cooling in Jeddah"></a>
 
-Jeddah plants trees to cool the city, and nearly all of them are irrigated with desalinated seawater, which takes a lot of energy to produce. Wahaj is a Python and Google Earth Engine framework that measures, from Landsat imagery, how much cooling that greening buys and what it costs.
+Jeddah plants trees to cool the city, but nearly all of its municipal water is desalinated seawater, which takes a lot of energy to produce. Wahaj is a Python and Google Earth Engine framework that measures, from Landsat imagery, how much cooling that greening buys and what it costs.
 
-Outside the built-up area, the ground cooled by about 1.18 °C per newly greened pixel, and the result held across every robustness check. The model was a different story: XGBoost scored R² 0.795 in spatial cross-validation and still misestimated the cooling from planting by up to 7.2 °C. So Wahaj checks a model against measured effects before it can be used for planning, and blocks it where it fails. It also attaches a desalination cost to every degree of cooling (about 2.9–5.3 MWh a year).
+Outside the built-up area, the ground cooled by about 1.18 °C per newly greened pixel, and every robustness check pointed the same way. The model was a different story: XGBoost scored R² 0.795 in spatial cross-validation and still misestimated the cooling from planting by up to 7.2 °C. So Wahaj checks a model against measured effects before it can be used for planning, and blocks it where it fails. It also attaches a desalination cost to every degree of cooling (about 2.9–5.3 MWh a year).
 
 Wahaj won three international special awards and two medals at SIIF 2026 in Seoul, including the NRCT Gold Medal for Best International Invention. The code and data are archived on Zenodo so the results can be reproduced.
 
